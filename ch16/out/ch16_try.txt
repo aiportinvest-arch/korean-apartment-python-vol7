@@ -1,0 +1,29 @@
+eok: 12억 3,000만 | 9억 5,000만 | 31억 2,800만 | -2,500만 | 5,000만 | 0 | –
+
+전세 있음 5개:
+  /ko/tools/purchase/?price=152000&jeonse=88000&area=84.97
+  /ko/tools/gap-investment/?price=152000&jeonse=88000&area=84.97
+  /ko/tools/jeonse-wolse/?price=152000&jeonse=88000&area=84.97
+  /ko/tools/mortgage/?price=152000&jeonse=88000&area=84.97
+  /ko/tools/tax-cost/?price=152000&jeonse=88000&area=84.97
+전세 없음: 4 개
+받는 칸 purchase → {'P': '152000', 'area': '84.97'}
+받는 칸 mortgage → {'P': '152000'}
+받는 칸 tax-cost → {'a_price': '152000', 'a_area': '84.97'}
+받는 칸 purchase → {}
+  서울>강남구               규제지역 True
+  경기>경부1권>성남시>분당구      규제지역 True
+  경기>성남시               규제지역 False
+  경기>수원시>권선구           규제지역 False
+  경기>동부1권>구리시          규제지역 True
+  경기>화성시>동탄구           규제지역 True
+  경기>화성시               규제지역 False
+
+6개월 평균 453.7건
+  06월  680건  +49.9% → ('up', 29)
+  07월  735건  +62.0% → ('up', 34)
+  08월  533건  +17.5% → ('up', 13)
+  09월  415건   -8.5% → ('down', 8)
+  10월  351건  -22.6% → ('down', 15)
+  11월    8건  -98.2% → ('down', 34)
+반올림 차이: x=-29% cap 60 → 파이썬 ('down', 18) / Math.round ('down', 19)

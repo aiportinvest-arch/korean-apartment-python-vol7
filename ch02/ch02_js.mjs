@@ -1,0 +1,27 @@
+// 2장 대조(node): 화면 공용 모듈 common_kr.js 의 함수 본문을 파일에서 그대로 떼어 내 실행한다.
+// (브라우저 전용 import 가 있어 모듈째 불러오지 않는다.) 사용: node ch02_js.mjs <common_kr.js> <kr.js> <rules_kr.json> <kr_rone.json>
+import { readFileSync } from "node:fs";
+import { pathToFileURL } from "node:url";
+const [commonPath, krPath, rulesPath, ronePath] = process.argv.slice(2);
+const src = readFileSync(commonPath, "utf8").split("\n");
+const want = ["SIDO", "regionIdByFull", "sidoRegions", "unsoldOf", "unsoldNational", "series", "lastValue", "yoy", "defaultsFor"];
+const chunks = [];
+for (const name of want) {   // "export function 이름(" 또는 "export const 이름 =" 줄부터 다음 export·주석 줄 전까지
+  const i = src.findIndex(l => l.startsWith(`export function ${name}(`) || l.startsWith(`export const ${name} =`));
+  let j = i + 1; while (j < src.length && !/^(export |\/\/)/.test(src[j])) j++;
+  chunks.push(src.slice(i, j).join("\n").replace(/^export /, ""));
+}
+const F = new Function(chunks.join("\n") + `\nreturn { ${want.join(", ")} };`)();
+const K = await import(pathToFileURL(krPath).href);
+const { loadRules } = await import(pathToFileURL(krPath.replace(/kr\.js$/, "rules.js")).href);
+const R = loadRules(JSON.parse(readFileSync(rulesPath, "utf8")));
+const rone = JSON.parse(readFileSync(ronePath, "utf8"));
+const out = { regions: {}, sido: {} };
+for (const id of ["500001", "500008", "500009", "500011"]) {
+  const s = F.series(rone, "sale_index", id), l = F.lastValue(s), back = s.values[l.i - 36];
+  out.regions[id] = { yoy: F.yoy(s), g3: back ? (Math.pow(l.v / back, 1 / 3) - 1) * 100 : null, d: F.defaultsFor(rone, id, R, K.isRegulated) };
+}
+for (const r of F.sidoRegions(rone)) out.sido[r.label] = { yoy: F.yoy(F.series(rone, "sale_index", r.id)), unsold: F.unsoldOf(rone, r.label)?.v ?? null };
+out.national = F.unsoldNational(rone);
+out.lines = chunks.map(c => c.split("\n").length).reduce((a, b) => a + b, 0);
+console.log(JSON.stringify(out));

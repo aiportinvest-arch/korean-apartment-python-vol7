@@ -1,0 +1,7 @@
+test_engine.js: JS engine tests: 96 passed, 0 failed, 96 total
+  이름에 PMI가 든 항목 5개, 실패 0개
+mort  사례  54개 x 값 7개, 불일치 0개
+item  사례 216개 x 값 3개, 불일치 0개
+sale  사례 144개 x 값 4개, 불일치 0개
+합계 414개 사례 중 불일치 0개
+SALT 상한 점검: [40400, 40400.0, 30400.1, 11900.0]

@@ -1,0 +1,33 @@
+일치   refi_cash 월 절약               파이썬        207.117  엔진        207.117
+일치   refi_cash 본전(개월)             파이썬             29  엔진             29
+일치   refi_cash 새 대출 남은 이자         파이썬    454957.7549  엔진    454957.7549
+일치   refi_roll 월 절약               파이썬       166.7546  엔진       166.7546
+일치   refi_roll 본전(개월)             파이썬             36  엔진             36
+일치   refi_roll 새 대출 남은 이자         파이썬    463488.2128  엔진    463488.2128
+일치   refi_keep 월 절약               파이썬       135.7722  엔진       135.7722
+일치   refi_keep 본전(개월)             파이썬             45  엔진             45
+일치   refi_keep 새 대출 남은 이자         파이썬    400577.7195  엔진    400577.7195
+일치   rental_RX NOI                파이썬        16620.0  엔진          16620
+일치   rental_RX DS                 파이썬     18878.7917  엔진     18878.7917
+일치   rental_RX CFBT               파이썬     -2258.7917  엔진     -2258.7917
+일치   rental_RX DSCR               파이썬         0.8804  엔진         0.8804
+일치   rental_RX breakevenOccupancy 파이썬       102.5293  엔진       102.5293
+일치   rental_RX leverageSpread     파이썬        -2.8506  엔진        -2.8506
+     rental_RX 원장 점검: 엔진 transferOK=True reconcileOK=True
+일치   rental_OHIO NOI              파이썬      1631.8061  엔진      1631.8061
+일치   rental_OHIO DS               파이썬     19548.7699  엔진     19548.7699
+일치   rental_OHIO CFBT             파이썬    -17916.9638  엔진    -17916.9638
+일치   rental_OHIO DSCR             파이썬         0.0835  엔진         0.0835
+일치   rental_OHIO breakevenOccupancy 파이썬       234.8695  엔진       234.8695
+일치   rental_OHIO leverageSpread   파이썬        -8.1444  엔진        -8.1444
+     rental_OHIO 원장 점검: 엔진 transferOK=True reconcileOK=True
+일치   reit 세후 금액                   파이썬    144534.6097  엔진    144534.6097
+일치   reit IRR(%)                  파이썬          5.577  엔진          5.577
+일치   reit 순자산 대비(%)               파이썬           16.8  엔진           16.8
+일치   reit_vnq 세후 금액               파이썬     163706.706  엔진     163706.706
+일치   reit_vnq IRR(%)              파이썬         6.9002  엔진         6.9002
+일치   reit_vnq 순자산 대비(%)           파이썬           16.8  엔진           16.8
+
+엔진만: 리츠 화면 직접 보유 IRR 5.36%, 1달러당 2.17, 투입 $84,000
+엔진만: 임대 분석 기본값 7년 보유(출구 cap 6%) IRR None, 1달러당 -3.58, 매각가 $33,449, 매각 순현금 $-176,237
+불일치 0건

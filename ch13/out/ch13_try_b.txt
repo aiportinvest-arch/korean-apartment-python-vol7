@@ -1,0 +1,15 @@
+사례                                 ok()로 판정                     참·거짓으로 판정
+매매: DSR 42%, 예금 대비 −7.56%p         ['dsr_over', 'purchase_below_deposit'] ['dsr_over', 'purchase_below_deposit']
+매매: DSR 40% 정확히                    []                           []
+전세: 내재 전환율 6.5% > 상한 4.5%          ['jeonse_conv_over_cap']     ['jeonse_conv_over_cap']
+전세: 상한 값 없음                        []                           []
+분양: 계약 첫 달(0)부터 부족                 ['presale_shortfall']        []  <- 다름
+분양: 7개월 차부터 부족                     ['presale_shortfall']        ['presale_shortfall']
+분양: 부족 없음(None)                    []                           []
+재건축: 최악 순이익 −2억 8,329만             ['redev_negative']           ['redev_negative']
+재건축: 최악 순이익 0                      []                           []
+계산 실패(NaN)                         []                           []
+
+{sub}·{path} 피연산자:
+  초과액 (만원) = 8644.0
+  한도 값이 없으면 = None

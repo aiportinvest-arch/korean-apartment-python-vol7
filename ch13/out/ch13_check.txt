@@ -1,0 +1,7 @@
+상태 수: {'confirmed': 53, 'struct': 2, 'unknown': 1, 'unsure': 1} | 상수와 같음: True
+상수 7개의 상태가 파일과 같음: True
+화면별 규칙 이름이 화면 코드와 같음: True (8개 화면)
+ruleNote: 규칙 이름 묶음 213개, 불일치 0개 (화면 13개를 상수 버전으로 다시 비교: 불일치 0개)
+flags: 입력 500개 x 경고 규칙 13개, 결과 목록 불일치 0개
+  가장 자주 뜬 경고: [('presale_shortfall', 308), ('loan_forbidden', 265), ('cgt_surcharge', 238)] | 한 번도 안 뜬 경고: []
+  presale.shortfall = 0 일 때 경고: ['presale_shortfall']

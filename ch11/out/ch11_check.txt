@@ -1,0 +1,9 @@
+test_kr.js: KR engine tests: 107 passed, 0 failed, 107 total
+  출처가 '손계산'인 항목 19개, 실패 0개
+acq    사례 168개, 불일치 0개
+prop   사례  14개, 불일치 0개
+jb     사례  16개, 불일치 0개
+cgt    사례 128개, 불일치 0개
+fee    사례   9개, 불일치 0개
+stamp  사례   9개, 불일치 0개
+합계 344개 중 불일치 0개

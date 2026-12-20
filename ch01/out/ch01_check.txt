@@ -1,0 +1,23 @@
+MENU['ko'] 원래 값 일치: True / 확장 뒤 일치: True
+  group_of_pid('region') = '시장', 다시 쓴 사이드바 첫 묶음 = '시장'
+  group_of_pid('mortgage') = '판단', 다시 쓴 사이드바 첫 묶음 = '판단'
+  group_of_pid('lrace') = '상장 부동산', 다시 쓴 사이드바 첫 묶음 = '상장 부동산'
+  group_of_pid('data') = '근거', 다시 쓴 사이드바 첫 묶음 = '근거'
+
+| 템플릿 | 움직이는 화면 | 같은 결과 | 빌드 뒤 순서(앞 6개) |
+|---|---:|---|---|
+| board | 1 | True | hero, h1, lead, reel, tm |
+| gap | 1 | True | h1, lead, reel, card |
+| home | 1 | True | h1, wrap, reel, note, tm |
+| jeonse | 2 | True | h1, lead, reel, reel, card, card |
+| map | 1 | True | h1, lead, reel |
+| mortgage | 1 | True | h1, lead, reel, card, tm |
+| presale | 3 | True | h1, lead, reel, reel, reel, tm |
+| pubauction | 1 | True | h1, lead, reel, tm |
+| purchase | 2 | True | h1, lead, reel, reel, card, tm |
+| redev | 1 | True | h1, lead, reel, card |
+| region | 1 | True | h1, lead, reel, tm |
+
+모든 템플릿에서 같은 결과: True
+홈 감싸기: True
+홈 감싸기 안에서 움직이는 화면이 소개 문단 뒤로: True

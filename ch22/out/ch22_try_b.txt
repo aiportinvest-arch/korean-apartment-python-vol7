@@ -1,0 +1,8 @@
+리츠[기본값] 10년 뒤 $149,300, 양도세 $4,765, 세후 $144,535, IRR 5.58%, 1달러당 1.72, 순자산 대비 16.8%
+리츠[VNQ 선택] 10년 뒤 $172,022, 양도세 $8,315, 세후 $163,707, IRR 6.90%, 1달러당 1.95, 순자산 대비 16.8%
+
+가중치 [3, 2, 2, 1] Florida 3.61 | Ohio 3.51 | Texas 0.11 | California -7.23
+가중치 [0, 0, 5, 0] Texas 3.67 | Ohio 2.93 | Florida 2.00 | California -8.60
+가중치 [0, 0, 0, 5] Florida 6.04 | Ohio 3.76 | Texas -4.09 | California -5.71
+가중치 [5, 0, 0, 0] Ohio 5.05 | Texas 3.24 | Florida -0.29 | California -8.00
+총임대수익률: Texas 5.93%, Florida 5.58%, Ohio 5.78%, California 3.33%

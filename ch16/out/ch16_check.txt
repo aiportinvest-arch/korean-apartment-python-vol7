@@ -1,0 +1,18 @@
+서울·경기 지역 경로 173개: kr.js 참 88개, 파이썬 참 88개, 다른 것 0개
+경기에서 참인 끝 이름: 경부1권>과천시, 경부1권>의왕시, 과천시, 광명시, 구리시, 동부1권>구리시, 동부1권>하남시, 서해안권>광명시, 성남시>분당구, 성남시>수정구, 성남시>중원구, 수원시>영통구, 수원시>장안구, 수원시>팔달구, 안양시>동안구, 용인시>기흥구, 용인시>수지구, 의왕시, 하남시, 화성시>동탄구
+
+단지 줄 1434개 (서울·경기 구·시 쪽 전체)
+매매 표본  전세 건수  전세가율   줄 수
+3건 이상     0건        빈칸         75
+3건 이상     1건        빈칸        127
+3건 이상     2건 이상     표시       1173
+3건 이상     2건 이상     빈칸          1
+3건 미만     0건        빈칸         20
+3건 미만     1건        빈칸         20
+3건 미만     2건 이상     표시         13
+3건 미만     2건 이상     빈칸          5
+/ko/tools/purchase/          칸 {'P': True, 'area': True}  seoul_prefill.js 포함 True
+/ko/tools/gap-investment/    칸 {'P': True, 'J': True, 'area': True}  seoul_prefill.js 포함 True
+/ko/tools/jeonse-wolse/      칸 {'P': True, 'j': True}  seoul_prefill.js 포함 True
+/ko/tools/mortgage/          칸 {'P': True}  seoul_prefill.js 포함 True
+/ko/tools/tax-cost/          칸 {'a_price': True, 'a_area': True}  seoul_prefill.js 포함 True
