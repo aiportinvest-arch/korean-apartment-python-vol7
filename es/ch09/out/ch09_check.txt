@@ -1,0 +1,13 @@
+minPriceAfter, 66 casos (3 avalúos x 0-10 rondas desiertas x 2 tipos): máx. diferencia KRW 0, discrepancias: 0
+
+Misma propiedad (KRW 500M, 3 rondas desiertas), misma oferta de KRW 360M, solo cambia kind
+| Concepto | Judicial (rebaja 20%) | Onbid |
+|---|---:|---:|
+| Precio mínimo | 256.00M | 350.00M |
+| Depósito | 25.60M | 35.00M |
+| Costo total | 381.96M | 381.96M |
+| Ganancia sin impuestos | 116.04M | 116.04M |
+| Ganancia con impuestos | 28.61M | 28.61M |
+| Rend. sobre fondos propios (%) | 7.49 | 7.49 |
+
+Tabla de reglas onbidPayDays: {'default': 7, 'extendMax': 30} (auctionBid no devuelve ningún dato de calendario)

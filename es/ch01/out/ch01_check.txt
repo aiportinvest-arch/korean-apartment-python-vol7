@@ -1,0 +1,23 @@
+MENU['ko']: coinciden los valores originales: True / coinciden tras las extensiones: True
+  group_of_pid('region') = 'Mercado', primer grupo lateral en la reescritura = 'Mercado'
+  group_of_pid('mortgage') = 'Decidir', primer grupo lateral en la reescritura = 'Decidir'
+  group_of_pid('lrace') = 'Inmobiliario cotizado', primer grupo lateral en la reescritura = 'Inmobiliario cotizado'
+  group_of_pid('data') = 'Evidencia', primer grupo lateral en la reescritura = 'Evidencia'
+
+| Plantilla | Paneles animados | Mismo resultado | Orden tras construir (6 primeros) |
+|---|---:|---|---|
+| board | 1 | True | hero, h1, lead, reel, tm |
+| gap | 1 | True | h1, lead, reel, card |
+| home | 1 | True | h1, wrap, reel, note, tm |
+| jeonse | 2 | True | h1, lead, reel, reel, card, card |
+| map | 1 | True | h1, lead, reel |
+| mortgage | 1 | True | h1, lead, reel, card, tm |
+| presale | 3 | True | h1, lead, reel, reel, reel, tm |
+| pubauction | 1 | True | h1, lead, reel, tm |
+| purchase | 2 | True | h1, lead, reel, reel, card, tm |
+| redev | 1 | True | h1, lead, reel, card |
+| region | 1 | True | h1, lead, reel, tm |
+
+Mismo resultado en todas las plantillas: True
+Envoltura del inicio: True
+Dentro de la envoltura del inicio el panel animado pasa detrás del párrafo inicial: True

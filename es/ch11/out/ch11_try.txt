@@ -1,0 +1,19 @@
+[compra] 800M, 84 m2, 1 vivienda: tasa 2.3333%,
+  adquisición 18.6664M, educación 1.8666M, rural 0.0000M, total 20.5330M
+  corretaje 3.2000M (con IVA 3.5200M), timbre 0.1500M
+  costos de compra: sin IVA 23.8830M / con IVA 24.2030M
+[préstamo] LTV 40% 320M, 4%, 30 años: al mes 1.5277M,
+  al año 18.3327M, ingreso mínimo con DSR 40% 45.8319M
+  dinero propio = 800M - 320M + costos de compra (con IVA) = 504.20M
+[tenencia] oficial 600M, 1 vivienda: razón 44%, base 264M,
+  predial 0.3480M + urbano 0.3696M + educación 0.0696M = 0.7872M
+  global: base 0M, bruto 0.0000M, crédito por predial 0.0000M,
+  impuesto 0.0000M, rural 0.0000M
+[tenencia] oficial 1500M, 1 vivienda: razón 45%, base 675M,
+  predial 2.0700M + urbano 0.9450M + educación 0.4140M = 3.4290M
+  global: base 180M, bruto 0.9000M, crédito por predial 0.4140M,
+  impuesto 0.4860M, rural 0.0972M
+[recargo] zona ajustada, 2 viviendas, 800M: tasa 8.0%,
+  adquisición 64.0000M, educación 3.2000M, total 67.2000M
+[más de 85 m2] 1,000M, 120 m2: adquisición 30.0000M,
+  educación 3.0000M, rural 2.0000M, total 35.0000M

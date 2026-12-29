@@ -1,0 +1,36 @@
+venta pública: precio mínimo por rondas desiertas (minPriceAfter, onbid)
+  0: KRW 1,000.00M, 1: KRW 900.00M, 2: KRW 800.00M, 3: KRW 700.00M
+  4: KRW 600.00M, 5: KRW 500.00M, 6: KRW 500.00M, 8: KRW 500.00M
+  embargados 2025, todos los usos, razones de totales:
+  adjudicación/avalúo 37.7% · mínimo/avalúo 34.3% · adjudicación/mínimo 109.9%
+  (promedio de la pantalla: 57.09% del avalúo y 111.23% del mínimo)
+
+puntos (8 años sin vivienda, 3 dependientes, cuenta de 10 años):
+  sin vivienda 18 · dependientes 20 · cuenta 12 · total 50 / 84
+  con cuenta del cónyuge de 4 años: cuenta 15 (máximo 17) · total 53
+  modelo con 50 puntos: 2:1 → 92.1%, 5:1 → 45.9%, 46.44:1 → 0.1%
+  modelo con 70 puntos: 2:1 → 100.0%, 5:1 → 99.9%, 46.44:1 → 68.3%
+
+preventa: inicial KRW 90.00M / intermedios KRW 540.00M / saldo KRW 270.00M
+  primer faltante en el mes 4 · faltante máximo KRW 164.49M
+  curva cada 6 meses (mes: efectivo)
+  0: KRW 75.00M, 6: KRW 2.34M, 12: −KRW 63.29M, 18: −KRW 94.91M
+  24: −KRW 164.49M, 30: −KRW 163.40M
+  préstamo intermedio a la entrega KRW 324.00M (la curva no lo paga)
+  con interés diferido, faltante máximo KRW 150.00M
+
+reconstrucción: tasa de proporcionalidad 120.0% · derecho KRW 600.00M
+  aporte KRW 200.00M · gravamen KRW 2.00M
+  atraso +0: 8 años · financ. KRW 288.00M · desembolso KRW 1,390.00M
+    neto KRW 410.00M · 29.5%
+  atraso +3: 11 años · financ. KRW 396.00M · desembolso KRW 1,498.00M
+    neto KRW 302.00M · 20.2%
+  atraso +6: 14 años · financ. KRW 504.00M · desembolso KRW 1,606.00M
+    neto KRW 194.00M · 12.1%
+  cambio del valor total después: tasa, aporte, neto
+    -20%: 84.0%, KRW 380.00M, KRW 230.00M
+    -10%: 102.0%, KRW 290.00M, KRW 320.00M
+    +0%: 120.0%, KRW 200.00M, KRW 410.00M
+    +10%: 138.0%, KRW 110.00M, KRW 500.00M
+    +20%: 156.0%, KRW 20.00M, KRW 590.00M
+  con delayYears=2 el neto base sigue en KRW 410.00M (atraso ignorado)

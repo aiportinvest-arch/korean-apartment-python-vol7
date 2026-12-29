@@ -1,0 +1,28 @@
+gap: own cash KRW 168.36M · jeonse ratio 66.9%
+  price drop to the deposit 33.1% · annual return -2.3127%
+  worst cases (price drop, new jeonse drop)
+  −10%, −10%: equity KRW 110.20M, to repay KRW 32.00M
+  −20%, −10%: equity KRW 62.40M, to repay KRW 32.00M
+  −20%, −20%: equity KRW 62.40M, to repay KRW 64.00M
+  grid: sum of flows, KRW million
+  per year      2 years    4 years    6 years
+  -10%          -104.13    -178.30    -238.36
+   -5%           -60.15    -103.15    -141.92
+   +0%           -13.80     -15.13     -16.47
+   +3%            13.86      38.70      63.32
+   +5%            30.36      71.64     111.05
+  +10%            69.28     146.82     240.00
+
+auction: minimum price KRW 640.00M · deposit KRW 64.00M
+  acquisition taxes KRW 11.47M · pre-tax KRW 278.53M
+  gains tax + local KRW 212.54M (short1y)
+  after tax KRW 65.99M · on own cash KRW 716.47M: 9.2%
+  maximum bid for a  0% target: KRW 939.01M
+  maximum bid for a  5% target: KRW 780.30M
+  maximum bid for a 10% target: KRW 663.90M
+  by bid: after-tax profit, return on own cash
+       KRW 600.00M     KRW 85.51M  13.5%
+       KRW 700.00M     KRW 61.07M  8.3%
+       KRW 800.00M     KRW 36.30M  4.3%
+       KRW 900.00M     KRW 11.19M  1.2%
+     KRW 1,000.00M    −KRW 63.00M  -6.0%

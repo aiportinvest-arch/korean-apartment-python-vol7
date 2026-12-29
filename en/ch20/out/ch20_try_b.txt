@@ -1,0 +1,19 @@
+[Buy vs rent] $350,000, 10% down, 7.11%, rent $1,403, 15 years
+  yr  1  buy $   37,202  rent $   69,217  owner cost $3,171/mo  rent $1,403/mo
+  yr  5  buy $  145,496  rent $  177,819  owner cost $3,396/mo  rent $1,579/mo
+  yr 10  buy $  323,767  rent $  351,517  owner cost $3,628/mo  rent $1,831/mo
+  yr 15  buy $  565,550  rent $  574,679  owner cost $4,111/mo  rent $2,122/mo
+  breakeven: none within 15 years
+  prices 4.1%/yr: rent growth 2/3/4% →  -196,055  -168,287  -138,147
+  prices 6.1%/yr: rent growth 2/3/4% →   -36,898    -9,129   +21,010
+  prices 8.1%/yr: rent growth 2/3/4% →  +174,781  +202,549  +232,688
+  (experiment) tax on purchase price: year-15 buy-rent +51,883
+[Cost of ownership] $400,000, 20% down, 7.11%, prices 3%/yr, insurance 5%/yr
+  #1 California rate 0.70%  year-1 $2,868/mo  10-yr total $358,776
+  #2 Florida    rate 0.76%  year-1 $2,889/mo  10-yr total $361,665
+  #3 Ohio       rate 1.31%  year-1 $3,074/mo  10-yr total $387,069
+  #4 Texas      rate 1.49%  year-1 $3,133/mo  10-yr total $395,186
+  TX year-1 monthly: P&I $2,153 + tax $497 + ins. $150 + maint. $333
+  assessment market  : year-10 tax $7,782, 10-yr total $395,186
+  assessment capped  : year-10 tax $7,128, 10-yr total $392,119
+  assessment purchase: year-10 tax $5,964, 10-yr total $386,455

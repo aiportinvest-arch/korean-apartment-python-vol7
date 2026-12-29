@@ -1,0 +1,48 @@
+item                           Python         engine result
+annuity first month      2,118,047.02   2,118,047.02 match
+annuity last month       2,118,047.02   2,118,047.02 match
+annuity interest       362,496,927.64 362,496,927.64 match
+principal first month    2,737,777.78   2,737,777.78 match
+principal last month     1,115,629.63   1,115,629.63 match
+principal interest     293,613,333.33 293,613,333.33 match
+grace first month        1,626,666.67   1,626,666.67 match
+grace last month         2,150,466.68   2,150,466.68 match
+grace interest         367,882,403.71 367,882,403.71 match
+graduated first month    1,304,399.15   1,304,399.15 match
+graduated last month     4,067,966.30   4,067,966.30 match
+graduated interest     477,885,740.33 477,885,740.33 match
+LTV limit              320,000,000.00 320,000,000.00 match
+region cap             600,000,000.00 600,000,000.00 match
+DSR(%)                          38.69          38.69 match
+DSR 40% limit          413,555,538.03 413,555,538.03 match
+25-cell grid max diff            0.00           0.00 match
+rent (rate 5.33%)        2,256,366.67   2,256,366.67 match
+conversion cap (%)               5.00           5.00 match
+jeonse per month         1,720,500.00   1,720,500.00 match
+rent per month           1,425,000.00   1,425,000.00 match
+landlord yield (%)               2.13           2.13 match
+acquisition (800M)      20,533,040.00  20,533,040.00 match
+property tax (900M)      1,512,000.00   1,512,000.00 match
+capital gains (1,500M)  12,936,000.00  12,936,000.00 match
+sale broker fee          3,200,000.00   3,200,000.00 match
+lease broker fee         1,500,000.00   1,500,000.00 match
+stamp duty                 150,000.00     150,000.00 match
+
+28 match, 0 differ
+
+[engine only] purchase screen defaults (Seoul KRW 1,086M, loan 434M, 5 years):
+  net gain KRW -160.67M, own cash KRW 699.16M
+  return -4.56% a year, growth that matches the deposit 4.83%
+[engine only] net gain (KRW million), price change x rate: 3.88% / 4.88% / 5.88%
+  -4%/yr  -336.91 / -358.35 / -379.99
+  -2%/yr  -242.61 / -264.05 / -285.68
+  +0%/yr  -139.23 / -160.67 / -182.30
+  +2%/yr  -27.23 / -48.67 / -70.30
+  +4%/yr  91.93 / 70.50 / 48.86
+  +6%/yr  218.86 / 197.43 / 175.79
+[engine only] 4 sensitivity rows, KRW million
+  (the screen shows the 3 widest):
+  growthPct    up +54.89  down -52.73  swing 107.63
+  loanRatePct  up -21.63  down +21.44  swing 43.07
+  loan         up -10.17  down +10.17  swing 20.35
+  price        up -5.74  down +5.94  swing 11.67

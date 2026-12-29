@@ -1,0 +1,12 @@
+Puntos (sin vivienda, dependientes, cuenta, cónyuge) -> motor / Python
+  (8, 3, 10, 0): (18, 20, 12, 50) / (18, 20, 12, 50) coincide
+  (7, 2, 9, 0): (16, 15, 11, 42) / (16, 15, 11, 42) coincide
+  (7, 2, 9, 4): (16, 15, 14, 45) / (16, 15, 14, 45) coincide
+  (0.5, 0, 0.4, 0): (2, 5, 1, 8) / (2, 5, 1, 8) coincide
+  (15.5, 7, 20, 10): (32, 35, 17, 84) / (32, 35, 17, 84) coincide
+  (3.9, 1, 1.5, 2.5): (8, 10, 5, 23) / (8, 10, 5.0, 23.0) coincide
+Curva de efectivo -> motor (faltante, primer mes con faltante) / Python
+  precio KRW 900M, préstamo para el saldo KRW 300M: (164,493,600, 4) / (164,493,600, 4) coincide
+  precio KRW 600M, préstamo para el saldo KRW 0M: (40,000,000, 30) / (40,000,000, 30) coincide
+  precio KRW 600M, préstamo para el saldo KRW -30M: (94,888,000, 30) / (94,888,000, 30) coincide
+discrepancias: 0

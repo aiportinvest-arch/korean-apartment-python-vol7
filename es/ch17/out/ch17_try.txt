@@ -1,0 +1,26 @@
+Tipos de pago (préstamo KRW 400M, 30 años, 4.88%)
+  cuota fija     1.ª KRW 2.12M  últ. KRW 2.12M  interés KRW 362.50M
+  capital fijo   1.ª KRW 2.74M  últ. KRW 1.12M  interés KRW 293.61M
+  gracia (12 m)  1.ª KRW 1.63M  últ. KRW 2.15M  interés KRW 367.88M
+  creciente +4%  1.ª KRW 1.30M  últ. KRW 4.07M  interés KRW 477.89M
+
+Límite LTV KRW 320.00M · tope regional KRW 600.00M
+DSR 38.7% · límite DSR 40% KRW 413.56M
+préstamo máximo = KRW 320.00M (la entrada de KRW 400M lo supera: loan_over_limit)
+
+Escalera de tasas: base KRW 2.12M, un paso de 0.25 puntos KRW 0.06M
+  6.38% +KRW 0.38M, 6.13% +KRW 0.31M, 5.88% +KRW 0.25M, 5.63% +KRW 0.19M
+  5.38% +KRW 0.12M, 5.13% +KRW 0.06M, 4.63% −KRW 0.06M, 4.38% −KRW 0.12M
+  4.13% −KRW 0.18M, 3.88% −KRW 0.24M, 3.63% −KRW 0.29M, 3.38% −KRW 0.35M
+
+Primera cuota mensual, tasa x préstamo (millones de KRW)
+  tasa  |     280 |     340 |     400 |     460 |     520
+  3.88% |    1.32 |    1.60 |    1.88 |    2.16 |    2.45
+  4.38% |    1.40 |    1.70 |    2.00 |    2.30 |    2.60
+  4.88% |    1.48 |    1.80 |    2.12 |    2.44 |    2.75
+  5.38% |    1.57 |    1.90 |    2.24 |    2.58 |    2.91
+  5.88% |    1.66 |    2.01 |    2.37 |    2.72 |    3.08
+
+Abanico: cambio mensual medio +0.0331 puntos
+  5/50/95% tras 12 meses = 4.57% / 5.28% / 6.08%
+trayectorias en o bajo la línea de refinanciamiento 3.88%: 0 de 500 = 0%

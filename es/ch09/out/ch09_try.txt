@@ -1,0 +1,35 @@
+[bien embargado con avalúo de KRW 500M]
+| Desiertas | Mínimo Onbid | Del avalúo | Depósito | Judicial 20% | Judicial 30% |
+|---:|---:|---:|---:|---:|---:|
+| 0 | KRW 500M | 100% | KRW 50M | KRW 500M | KRW 500M |
+| 1 | KRW 450M | 90% | KRW 45M | KRW 400M | KRW 350M |
+| 2 | KRW 400M | 80% | KRW 40M | KRW 320M | KRW 245M |
+| 3 | KRW 350M | 70% | KRW 35M | KRW 256M | KRW 171.5M |
+| 4 | KRW 300M | 60% | KRW 30M | KRW 204.8M | KRW 120.05M |
+| 5 | KRW 250M | 50% | KRW 25M | KRW 163.84M | KRW 84.03M |
+| 6 | KRW 250M | 50% | KRW 25M | KRW 131.07M | KRW 58.82M |
+| 8 | KRW 250M | 50% | KRW 25M | KRW 83.89M | KRW 28.82M |
+El piso (50%) se alcanza tras 5 rondas desiertas (unas 5 semanas a una ronda por semana)
+
+Tras 3 rondas desiertas: oferta mínima KRW 350M, depósito KRW 35M
+Si gana con KRW 360M -> saldo KRW 325M, vence 7 días desde la decisión de venta (hasta 30)
+  con una oferta de KRW 350M el depósito sigue en KRW 35M (se fija sobre la oferta mínima)
+  con una oferta de KRW 400M el depósito sigue en KRW 35M (se fija sobre la oferta mínima)
+  con una oferta de KRW 450M el depósito sigue en KRW 35M (se fija sobre la oferta mínima)
+
+[monto base] avalúo KRW 500M, primer precio de venta KRW 450M, tras 3 rondas desiertas
+  con 500M resulta KRW 350M, con 450M resulta KRW 315M
+
+[valor inicial de la pantalla: avalúo KRW 1,000M]
+| Desiertas | Mínimo Onbid | Del avalúo | Depósito | Judicial 20% | Judicial 30% |
+|---:|---:|---:|---:|---:|---:|
+| 0 | KRW 1,000M | 100% | KRW 100M | KRW 1,000M | KRW 1,000M |
+| 1 | KRW 900M | 90% | KRW 90M | KRW 800M | KRW 700M |
+| 2 | KRW 800M | 80% | KRW 80M | KRW 640M | KRW 490M |
+| 3 | KRW 700M | 70% | KRW 70M | KRW 512M | KRW 343M |
+| 4 | KRW 600M | 60% | KRW 60M | KRW 409.6M | KRW 240.1M |
+| 5 | KRW 500M | 50% | KRW 50M | KRW 327.68M | KRW 168.07M |
+| 6 | KRW 500M | 50% | KRW 50M | KRW 262.14M | KRW 117.65M |
+| 8 | KRW 500M | 50% | KRW 50M | KRW 167.77M | KRW 57.65M |
+
+KRW 500M, 3 rondas desiertas: mínimo Onbid menos mínimo judicial (rebaja 20%) = KRW 94M

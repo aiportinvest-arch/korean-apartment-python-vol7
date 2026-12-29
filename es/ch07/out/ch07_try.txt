@@ -1,0 +1,14 @@
+[puntos] valores iniciales, 8 años, 3 personas, 10 años: (18, 20, 12, 50)
+[puntos] hogar de ejemplo, 7 años, 2 personas, 9 años: (16, 15, 11, 42)
+[puntos] hogar de ejemplo + cuenta del cónyuge de 4 años: (16, 15, 14, 45)
+[puntos] sin vivienda 0.5 años, cuenta 0.4 años: (2, 5, 1, 8)
+
+[efectivo] valores iniciales (KRW 900M, 10/60, 6 x 4 meses, préstamo 60%, 4.88%, préstamo para el saldo KRW 300M, ahorros KRW 120M, KRW 1.5M al mes)
+  anticipo / pagos intermedios / saldo: KRW 90M / KRW 540M / KRW 270M
+  mayor faltante: KRW 164.49M | primer mes con faltante: 4
+  meses de pagos intermedios: [4, 8, 12, 16, 20, 24]
+
+[efectivo] hogar de ejemplo (KRW 600M, 20/60, 6 pagos intermedios, todos con préstamo, fondos propios KRW 200M, entrega en el mes 30)
+  préstamo para el saldo KRW 360M, interés diferido: faltante KRW 0, primer mes None, préstamo intermedio pendiente KRW 360M
+  préstamo para el saldo 0, interés diferido: faltante KRW 40M, primer mes 30, préstamo intermedio pendiente KRW 360M
+  préstamo para el saldo 0, interés mensual: faltante KRW 64.89M, primer mes 30, préstamo intermedio pendiente KRW 360M

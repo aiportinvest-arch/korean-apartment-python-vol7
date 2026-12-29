@@ -1,0 +1,48 @@
+concepto                       Python          motor estado
+cuota fija, 1.er mes     2,118,047.02   2,118,047.02 igual
+cuota fija, último       2,118,047.02   2,118,047.02 igual
+cuota fija, interés    362,496,927.64 362,496,927.64 igual
+capital fijo, 1.er mes   2,737,777.78   2,737,777.78 igual
+capital fijo, último     1,115,629.63   1,115,629.63 igual
+capital fijo, interés  293,613,333.33 293,613,333.33 igual
+gracia, 1.er mes         1,626,666.67   1,626,666.67 igual
+gracia, último           2,150,466.68   2,150,466.68 igual
+gracia, interés        367,882,403.71 367,882,403.71 igual
+creciente, 1.er mes      1,304,399.15   1,304,399.15 igual
+creciente, último        4,067,966.30   4,067,966.30 igual
+creciente, interés     477,885,740.33 477,885,740.33 igual
+límite LTV             320,000,000.00 320,000,000.00 igual
+tope regional          600,000,000.00 600,000,000.00 igual
+DSR(%)                          38.69          38.69 igual
+límite DSR 40%         413,555,538.03 413,555,538.03 igual
+25 celdas: máx. dif.             0.00           0.00 igual
+alquiler (5.33%)         2,256,366.67   2,256,366.67 igual
+tope conversión (%)              5.00           5.00 igual
+jeonse al mes            1,720,500.00   1,720,500.00 igual
+alquiler al mes          1,425,000.00   1,425,000.00 igual
+rend. arrendador (%)             2.13           2.13 igual
+adquisición (800M)      20,533,040.00  20,533,040.00 igual
+predial (900M)           1,512,000.00   1,512,000.00 igual
+ganancia (1,500M)       12,936,000.00  12,936,000.00 igual
+corretaje de venta       3,200,000.00   3,200,000.00 igual
+corretaje alquiler       1,500,000.00   1,500,000.00 igual
+timbre                     150,000.00     150,000.00 igual
+
+28 iguales, 0 distintos
+
+[solo motor] compra, valores iniciales (Seúl KRW 1,086M, préstamo 434M, 5 años):
+  ganancia neta KRW -160.67M, dinero propio KRW 699.16M
+  rendimiento -4.56% anual, alza que iguala al depósito 4.83%
+[solo motor] ganancia neta (millones de KRW), alza del precio x tasa: 3.88% / 4.88% / 5.88%
+  -4%/año  -336.91 / -358.35 / -379.99
+  -2%/año  -242.61 / -264.05 / -285.68
+  +0%/año  -139.23 / -160.67 / -182.30
+  +2%/año  -27.23 / -48.67 / -70.30
+  +4%/año  91.93 / 70.50 / 48.86
+  +6%/año  218.86 / 197.43 / 175.79
+[solo motor] 4 filas de sensibilidad, millones de KRW
+  (la pantalla muestra las 3 más amplias):
+  growthPct    sube +54.89  baja -52.73  amplitud 107.63
+  loanRatePct  sube -21.63  baja +21.44  amplitud 43.07
+  loan         sube -10.17  baja +10.17  amplitud 20.35
+  price        sube -5.74  baja +5.94  amplitud 11.67

@@ -1,0 +1,26 @@
+caso
+    con ok() | con veracidad
+compra: DSR 42%, -7.56 pp frente al depósito
+    ['dsr_over', 'purchase_below_deposit'] | ['dsr_over', 'purchase_below_deposit']
+compra: DSR exactamente 40%
+    [] | []
+jeonse: implícita 6.5% > tope 4.5%
+    ['jeonse_conv_over_cap'] | ['jeonse_conv_over_cap']
+jeonse: falta el tope
+    [] | []
+vivienda nueva: falta dinero desde el mes 0
+    ['presale_shortfall'] | []  <- difiere
+vivienda nueva: falta dinero desde el mes 7
+    ['presale_shortfall'] | ['presale_shortfall']
+vivienda nueva: nunca falta (None)
+    [] | []
+reurbanización: peor neto -KRW 283.29M
+    ['redev_negative'] | ['redev_negative']
+reurbanización: peor neto 0
+    [] | []
+cálculo fallido (NaN)
+    [] | []
+
+operandos {sub} y {path}:
+  exceso (unidades de KRW 10,000) = 8644.0
+  si falta el límite = None

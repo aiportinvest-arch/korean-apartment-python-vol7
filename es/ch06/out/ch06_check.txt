@@ -1,0 +1,25 @@
+500M / jeonse 400M, 2 a, precio +0%, jeonse +0%, prést. 0M, 2 viviendas:
+  cashIn 107.70M, suma de flujos -11.32M, imp. 0.00M, TIR -5.38%,
+  leverageOnGap 21.5% -> 24 valores, dif. máx. 0.000000
+500M / jeonse 400M, 2 a, precio +4.88%, jeonse +0%, prést. 0M, 2 viviendas:
+  cashIn 107.70M, suma de flujos 33.23M, imp. 5.18M, TIR +14.35%,
+  leverageOnGap 21.5% -> 24 valores, dif. máx. 0.000000
+500M / jeonse 400M, 2 a, precio -10.56%, jeonse +0%, prést. 0M, 2 viviendas:
+  cashIn 107.70M, suma de flujos -110.80M, imp. 0.00M, TIR —,
+  leverageOnGap 21.5% -> 24 valores, dif. máx. 0.000000
+500M / jeonse 400M, 4 a, precio +0%, jeonse -5%, prést. 0M, 2 viviendas:
+  cashIn 107.70M, suma de flujos 61.47M, imp. 0.00M, TIR +11.86%,
+  leverageOnGap 21.5% -> 26 valores, dif. máx. 0.000000
+500M / jeonse 400M, 4 a, precio +5%, jeonse +5%, prést. 0M, 2 viviendas, designada:
+  cashIn 144.20M, suma de flujos -51.66M, imp. 23.21M, TIR -10.39%,
+  leverageOnGap 28.8% -> 26 valores, dif. máx. 0.000000
+500M / jeonse 400M, 1 a, precio +20%, jeonse +0%, prést. 0M, 2 viviendas:
+  cashIn 107.70M, suma de flujos 29.68M, imp. 59.27M, TIR +27.56%,
+  leverageOnGap 21.5% -> 23 valores, dif. máx. 0.000000
+1600M / jeonse 1000M, 4 a, precio +3%, jeonse +0%, prést. 200M, 3 viviendas, designada:
+  cashIn 613.72M, suma de flujos -81.70M, imp. 0.00M, TIR -3.39%,
+  leverageOnGap 38.4% -> 26 valores, dif. máx. 0.000000
+478M / jeonse 320M, 4 a, precio +0%, jeonse +0%, prést. 0M, 2 viviendas:
+  cashIn 168.36M, suma de flujos -15.13M, imp. 0.00M, TIR -2.31%,
+  leverageOnGap 35.2% -> 26 valores, dif. máx. 0.000000
+diferencia máxima 0.000000 -> coincide

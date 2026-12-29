@@ -1,0 +1,14 @@
+[points] screen defaults, 8 years, 3 people, 10 years: (18, 20, 12, 50)
+[points] example household, 7 years, 2 people, 9 years: (16, 15, 11, 42)
+[points] example household + spouse account 4 years: (16, 15, 14, 45)
+[points] no home 0.5 years, account 0.4 years: (2, 5, 1, 8)
+
+[cash] screen defaults (KRW 900M, 10/60, 6 x 4 months, loan 60%, 4.88%, balance loan KRW 300M, savings KRW 120M, KRW 1.5M a month)
+  deposit / interim / balance: KRW 90M / KRW 540M / KRW 270M
+  largest shortfall: KRW 164.49M | first short month: 4
+  interim payment months: [4, 8, 12, 16, 20, 24]
+
+[cash] example household (KRW 600M, 20/60, 6 interim payments all borrowed, own funds KRW 200M, move-in at month 30)
+  balance loan KRW 360M, deferred interest: short KRW 0, first month None, interim loan left KRW 360M
+  balance loan 0, deferred interest: short KRW 40M, first month 30, interim loan left KRW 360M
+  balance loan 0, monthly interest: short KRW 64.89M, first month 30, interim loan left KRW 360M

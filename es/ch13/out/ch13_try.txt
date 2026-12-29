@@ -1,0 +1,37 @@
+57 reglas:
+  53 confirmado oficialmente
+   2 estructura legal revisada, valor derivado
+   1 requiere revisión (parcialmente confirmado)
+   1 requiere revisión (sin confirmar)
+
+[frase por pantalla]
+  Compra: Valores usados aquí con revisión incompleta: Ley de Impuestos Locales §13-2 (estructura legal revisada, valor derivado)
+  Subasta judicial: Valores usados aquí con revisión incompleta: La rebaja tras una subasta desierta varía según el juzgado (20%, 30%) (requiere revisión (sin confirmar))
+  Venta pública: (sin frase)
+  Inversión gap: (sin frase)
+  Jeonse/alquiler: (sin frase)
+  Préstamo: (sin frase)
+  Vivienda nueva: (sin frase)
+  Reurbanización: (sin frase)
+  Imp. 1: una vivienda 84㎡: (sin frase)
+  Imp. 1: una vivienda 120㎡: (sin frase)
+  Imp. 1: 2.ª vivienda, zona: Valores usados aquí con revisión incompleta: Ley de Impuestos Locales §13-2 (estructura legal revisada, valor derivado)
+  Imp. 2: tenencia: (sin frase)
+  Imp. 3: venta: (sin frase)
+
+[reglas poco revisadas que ninguna pantalla pasa a ruleNote]
+  acqEduRatio (estructura legal revisada, valor derivado)
+  tempTwoHomeDeadlineYears (requiere revisión (parcialmente confirmado))
+
+[reglas 'confirmadas' cuya fuente lleva una salvedad]
+  stressRatePct: ['secundarias']
+  acqNongteukPct: ['sin confirmar', 'no se pudo confirmar']
+  onbidDiscountPct: ['solo en resumen']
+
+[mismo estado, distinta redacción]
+  struct:
+    bajo los resultados 'estructura legal revisada, valor derivado'
+    pantalla de datos   'requiere revisión (derivado de una fórmula)'
+
+[con la redacción de la pantalla de datos]
+  Compra: Valores usados aquí con revisión incompleta: Ley de Impuestos Locales §13-2 (requiere revisión (derivado de una fórmula))

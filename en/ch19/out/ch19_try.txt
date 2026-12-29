@@ -1,0 +1,27 @@
+status of the 57 rules
+  officially confirmed                 53 (93%)
+  structure confirmed, figure derived   2 (4%)
+  needs check (partly confirmed)        1 (2%)
+  needs check (not confirmed)           1 (2%)
+rule table of the data screen: 31 rows
+  confirmed 29, struct 1, unsure 0, unknown 1
+  unconfirmed rules missing from the table:
+  acqEduRatio (struct), tempTwoHomeDeadlineYears (unsure)
+  one status, two wordings:
+    struct: line under screens 'structure confirmed, figure derived'
+            data screen 'needs check (derived by formula)'
+
+data-date strip: build value -> value shown on opening
+  no status file (the site copy)
+    strip : R-ONE 202609 · ECOS 202611 · SubHome 2026-11-06
+    server: R-ONE 202609 · ECOS 202611 · SubHome 2026-11-06
+  refresh 1: all three succeed
+    strip : R-ONE 202610 · ECOS 202612 · SubHome 2026-11-20
+    server: R-ONE 202610 · ECOS 202612 · SubHome 2026-11-20
+  refresh 2: ECOS fails, SubHome goes backwards
+    strip : R-ONE 202610 · ECOS 202611 · SubHome 2026-11-06
+    server: R-ONE 202610 · ECOS 202612 · SubHome 2026-11-20
+  status after refresh 2:
+    R-ONE: 202610
+    ECOS: no asof
+    SubHome: asof went backwards 2026-11-20 -> 2026-11-13

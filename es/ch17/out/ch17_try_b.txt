@@ -1,0 +1,18 @@
+alquiler = (jeonse - depósito) x 5.33% / 12 = KRW 2.26M  · tope legal 5.00%
+  por tasa: 4.33% KRW 1.83M, 5.33% KRW 2.26M, 6.33% KRW 2.68M
+inquilino: jeonse/mes KRW 1.72M · alquiler/mes KRW 1.43M · diferencia −KRW 0.30M
+  conversión implícita 3.07%
+seguridad del depósito: razón de jeonse 51.4% · caída hasta el depósito 48.6%
+arrendador: ingreso/año KRW 21.00M · invertido KRW 986.00M · rendimiento 2.13%
+
+adquisición 2.3333% = KRW 18.67M · educación KRW 1.87M
+  rural 0 (85 m2 o menos) · total KRW 20.53M
+predial: base KRW 405.00M -> impuesto KRW 0.79M · urbano KRW 0.57M
+  educación KRW 0.16M · total KRW 1.51M
+impuesto global: base KRW 0.00M (bajo la deducción de KRW 1,200M: no tributa)
+venta KRW 1,200.00M: ganancia KRW 370.00M · gravable KRW 0.00M
+  deducción 0% · base KRW 0.00M · impuesto KRW 0.00M + local KRW 0.00M
+venta KRW 1,500.00M: ganancia KRW 670.00M · gravable KRW 134.00M
+  deducción 40% · base KRW 77.90M · impuesto KRW 12.94M + local KRW 1.29M
+corretaje de venta KRW 3.20M (tasa 0.4%) + IVA KRW 0.32M
+  corretaje de alquiler KRW 1.50M (tasa 0.3%) · timbre KRW 0.15M

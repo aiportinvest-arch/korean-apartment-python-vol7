@@ -1,0 +1,33 @@
+igual refi_cash ahorro mensual     Python        207.117  motor        207.117
+igual refi_cash equilibrio (mes)   Python             29  motor             29
+igual refi_cash interés préstamo nuevo Python    454957.7549  motor    454957.7549
+igual refi_roll ahorro mensual     Python       166.7546  motor       166.7546
+igual refi_roll equilibrio (mes)   Python             36  motor             36
+igual refi_roll interés préstamo nuevo Python    463488.2128  motor    463488.2128
+igual refi_keep ahorro mensual     Python       135.7722  motor       135.7722
+igual refi_keep equilibrio (mes)   Python             45  motor             45
+igual refi_keep interés préstamo nuevo Python    400577.7195  motor    400577.7195
+igual rental_RX NOI                Python        16620.0  motor          16620
+igual rental_RX DS                 Python     18878.7917  motor     18878.7917
+igual rental_RX CFBT               Python     -2258.7917  motor     -2258.7917
+igual rental_RX DSCR               Python         0.8804  motor         0.8804
+igual rental_RX breakevenOccupancy Python       102.5293  motor       102.5293
+igual rental_RX leverageSpread     Python        -2.8506  motor        -2.8506
+     rental_RX control del libro: motor transferOK=True reconcileOK=True
+igual rental_OHIO NOI              Python      1631.8061  motor      1631.8061
+igual rental_OHIO DS               Python     19548.7699  motor     19548.7699
+igual rental_OHIO CFBT             Python    -17916.9638  motor    -17916.9638
+igual rental_OHIO DSCR             Python         0.0835  motor         0.0835
+igual rental_OHIO breakevenOccupancy Python       234.8695  motor       234.8695
+igual rental_OHIO leverageSpread   Python        -8.1444  motor        -8.1444
+     rental_OHIO control del libro: motor transferOK=True reconcileOK=True
+igual reit monto neto              Python    144534.6097  motor    144534.6097
+igual reit TIR(%)                  Python          5.577  motor          5.577
+igual reit % del patrimonio        Python           16.8  motor           16.8
+igual reit_vnq monto neto          Python     163706.706  motor     163706.706
+igual reit_vnq TIR(%)              Python         6.9002  motor         6.9002
+igual reit_vnq % del patrimonio    Python           16.8  motor           16.8
+
+Solo motor: pantalla REIT, TIR de propiedad directa 5.36%, recuperado por $1 2.17, invertido $84,000
+Solo motor: alquiler por defecto, 7 años (cap de salida 6%) TIR None, recuperado por $1 -3.58, precio de venta $33,449, efectivo neto de la venta $-176,237
+Diferencias: 0

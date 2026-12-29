@@ -1,0 +1,26 @@
+[valores iniciales]
+  ratio 120.00%, valor del derecho 600.00M, aporte 200.00M, gravamen por socio 2M
+  atraso años financiam.   invertido  ganancia neta  rend.
+  +0      8      288.00M    1,390.00M      410.00M    29.5%
+  +3     11      396.00M    1,498.00M      302.00M    20.2%
+  +6     14      504.00M    1,606.00M      194.00M    12.1%
+[caso de ejemplo: antes 70,000M, después 120,000M, costo 40,000M]
+  ratio 114.29%, valor del derecho 685.71M, aporte 214.29M, gravamen por socio 21M
+  atraso años financiam.   invertido  ganancia neta  rend.
+  +0      8      256.00M    1,291.29M      -91.29M    -7.1%
+  +3     11      352.00M    1,387.29M     -187.29M   -13.5%
+  +6     14      448.00M    1,483.29M     -283.29M   -19.1%
+  cambio de la ganancia neta por cada 3 años de atraso: -96.00M (= 800M x 4% x 3 años)
+[tabla del gravamen: ganancia excedente media por socio -> gravamen por socio]
+  80M -> 0M
+  100M -> 2M
+  130M -> 5M
+  200M -> 21M
+  300M -> 60M
+[cambio del valor total después del proyecto (caso de ejemplo)]
+  -20%: ratio 80.0%, aporte 420.00M, ganancia neta en el plazo base -297.00M
+  -10%: ratio 97.1%, aporte 317.14M, ganancia neta en el plazo base -194.14M
+  +0%: ratio 114.3%, aporte 214.29M, ganancia neta en el plazo base -91.29M
+  +10%: ratio 131.4%, aporte 111.43M, ganancia neta en el plazo base 11.57M
+  +20%: ratio 148.6%, aporte 8.57M, ganancia neta en el plazo base 114.43M
+[costo 50,000M] ratio 100.0%, aporte 300.00M

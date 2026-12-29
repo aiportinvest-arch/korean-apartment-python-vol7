@@ -1,0 +1,10 @@
+Supuestos: préstamo KRW 300M, 30 años, venta a los 5 años, precio KRW 600M
+  3.0%: cuota KRW 1,264,812, pagado en 5 años KRW 75.89M (interés KRW 42.61M, capital KRW 33.28M), saldo a los 5 años KRW 266.72M, costo (libro principal) KRW 62.01M = 10.3% del precio
+  4.0%: cuota KRW 1,432,246, pagado en 5 años KRW 85.93M (interés KRW 57.28M, capital KRW 28.66M), saldo a los 5 años KRW 271.34M, costo (libro principal) KRW 76.68M = 12.8% del precio
+  5.0%: cuota KRW 1,610,465, pagado en 5 años KRW 96.63M (interés KRW 72.11M, capital KRW 24.51M), saldo a los 5 años KRW 275.49M, costo (libro principal) KRW 91.51M = 15.3% del precio
+
+Plan (4.0%, 30 años)        mes 1       mes 13   último mes  interés total
+  Cuota fija          1,432,246    1,432,246    1,432,246    KRW 215.61M  saldo 0
+  Capital fijo        1,833,333    1,800,000      836,111    KRW 180.50M  saldo 0
+  12 de gracia        1,000,000    1,457,920    1,457,920    KRW 219.36M  saldo 0
+  Creciente +4%         860,329      894,742    2,683,065    KRW 279.02M  saldo 0

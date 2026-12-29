@@ -1,0 +1,10 @@
+conteo por estado: {'confirmed': 53, 'struct': 2, 'unknown': 1, 'unsure': 1} 
+  igual a las constantes: True
+los estados de las 7 constantes coinciden con el archivo: True
+los nombres por pantalla coinciden con el código: True (8 pantallas)
+ruleNote: 213 listas de reglas, diferencias: 0
+  (13 pantallas revisadas con las constantes, diferencias: 0)
+flags: 500 entradas x 13 reglas de aviso, diferencias: 0
+  más frecuentes: [('presale_shortfall', 308), ('loan_forbidden', 265), ('cgt_surcharge', 238)] 
+  nunca activadas: []
+  avisos cuando presale.shortfall = 0: ['presale_shortfall']

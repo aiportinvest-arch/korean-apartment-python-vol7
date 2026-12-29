@@ -1,0 +1,23 @@
+MENU['ko'] original values match: True / match after extensions: True
+  group_of_pid('region') = 'Market', first sidebar group in the rewrite = 'Market'
+  group_of_pid('mortgage') = 'Decide', first sidebar group in the rewrite = 'Decide'
+  group_of_pid('lrace') = 'Listed property', first sidebar group in the rewrite = 'Listed property'
+  group_of_pid('data') = 'Evidence', first sidebar group in the rewrite = 'Evidence'
+
+| Template | Animated panels | Same result | Order after build (first 6) |
+|---|---:|---|---|
+| board | 1 | True | hero, h1, lead, reel, tm |
+| gap | 1 | True | h1, lead, reel, card |
+| home | 1 | True | h1, wrap, reel, note, tm |
+| jeonse | 2 | True | h1, lead, reel, reel, card, card |
+| map | 1 | True | h1, lead, reel |
+| mortgage | 1 | True | h1, lead, reel, card, tm |
+| presale | 3 | True | h1, lead, reel, reel, reel, tm |
+| pubauction | 1 | True | h1, lead, reel, tm |
+| purchase | 2 | True | h1, lead, reel, reel, card, tm |
+| redev | 1 | True | h1, lead, reel, card |
+| region | 1 | True | h1, lead, reel, tm |
+
+Same result on every template: True
+Home wrapping: True
+Inside the home wrapping the animated panel moves after the intro paragraph: True

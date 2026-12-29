@@ -1,0 +1,16 @@
+[costos en efectivo] pago mensual $2,360 -> $2,153, ahorro $207.12/mes, equilibrio 29 meses, préstamo nuevo $320,000
+   interés pendiente $444,568 -> $454,958, ahorro neto a 5 años (fórmula de pantalla) $6,427, brecha de saldo a 5 años $2,970, neto de la brecha $3,457
+   diferencia de desembolso total hasta liquidar $16,390
+[costos en el préstamo] pago mensual $2,360 -> $2,193, ahorro $166.75/mes, equilibrio 36 meses, préstamo nuevo $326,000
+   interés pendiente $444,568 -> $463,488, ahorro neto a 5 años (fórmula de pantalla) $10,005, brecha de saldo a 5 años $8,624, neto de la brecha $1,381
+   diferencia de desembolso total hasta liquidar $24,920
+[mismo plazo restante] pago mensual $2,360 -> $2,224, ahorro $135.77/mes, equilibrio 45 meses, préstamo nuevo $320,000
+   interés pendiente $444,568 -> $400,578, ahorro neto a 5 años (fórmula de pantalla) $2,146, brecha de saldo a 5 años -$2,153, neto de la brecha $4,299
+   diferencia de desembolso total hasta liquidar -$37,990
+
+Alquiler: GSR $30,000, EGI $28,500, costos operativos $11,880, NOI $16,620
+  servicio de deuda $18,879, flujo de caja antes de impuestos -$2,259 (mensual -$188)
+  cap 5.54%, cash-on-cash -2.69%, DSCR 0.88, ocupación de equilibrio 102.5%
+  constante del préstamo 8.39%, diferencial de apalancamiento -2.85 pp
+  administración 8% (sobre EGI) $2,280, reserva 5% (sobre GSR) $1,500
+  control del libro transferOK=True reconcileOK=True

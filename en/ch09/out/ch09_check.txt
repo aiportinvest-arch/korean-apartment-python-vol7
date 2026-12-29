@@ -1,0 +1,13 @@
+minPriceAfter, 66 cases (3 appraisals x 0-10 failed rounds x 2 types): max gap KRW 0, mismatches: 0
+
+Same property (KRW 500M, 3 failed rounds), same bid of KRW 360M, only kind changed
+| Item | Court (20% cut) | Onbid |
+|---|---:|---:|
+| Minimum price | 256.00M | 350.00M |
+| Deposit | 25.60M | 35.00M |
+| Total cost | 381.96M | 381.96M |
+| Pre-tax profit | 116.04M | 116.04M |
+| After-tax profit | 28.61M | 28.61M |
+| Return on own funds (%) | 7.49 | 7.49 |
+
+Rule table onbidPayDays: {'default': 7, 'extendMax': 30} (auctionBid returns no schedule item)

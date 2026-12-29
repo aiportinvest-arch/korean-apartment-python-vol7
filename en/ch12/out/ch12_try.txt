@@ -1,0 +1,24 @@
+[20% down] loan $480,000, jumbo False
+  monthly P&I $3,034, year-1 interest $31,042, principal $5,365
+  lifetime interest $612,214,
+  10-year interest $290,997, balance after 10 years $406,925
+[5% down] loan $570,000, jumbo False
+  monthly P&I $3,603, year-1 interest $36,862, principal $6,371
+  lifetime interest $727,004,
+  10-year interest $345,558, balance after 10 years $483,224
+  PMI (0.5%/yr) $238/mo, on request month 124,
+  automatic month 135, midpoint of term month 180
+
+[itemized vs standard] 20% down, property tax 1.2%, marginal rate 22%
+  actual year-1 interest:
+    itemized $38,242, over standard $6,042, saving $1,329
+  month-1 interest x 12:
+    itemized $38,400, over standard $6,200, saving $1,364
+  year 1: interest $31,042 -> saving $1,329
+  year 5: interest $29,454 -> saving $980
+  year 10: interest $26,792 -> saving $394
+  single filer (standard $16,100): $4,871
+  plus $15,000 state income tax: $4,629 (SALT cap $40,400 binds)
+  SALT cap at MAGI $400,000: $40,400
+  SALT cap at MAGI $560,000: $23,900
+  SALT cap at MAGI $700,000: $10,000

@@ -1,0 +1,26 @@
+500M, jeonse 400M, 2 años, 0%/año (dinero en KRW): cashIn 107.70M, TIR -5.38%
+  flujos en unidades de KRW 10,000: [-10770, -71, 9709]
+
+Cambio del precio en 2 años como tasa anual (motor: IVA del corredor, ganancia)
+  +10% (+4.88%/año): suma   33.24M, imp. 5.18M, s/ dinero  +30.9%, TIR +14.35%
+   +0% (+0.00%/año): suma  -11.32M, imp. 0.00M, s/ dinero  -10.5%, TIR -5.38%
+  -10% (-5.13%/año): suma  -61.05M, imp. 0.00M, s/ dinero  -56.7%, TIR -34.02%
+  -20% (-10.56%/año): suma -110.78M, imp. 0.00M, s/ dinero -102.9%, TIR —
+
+Cuadrícula (suma de flujos): cambio anual del precio x tenencia 2, 2, 4 años
+  -10%       -105.81M        -105.81M        -183.41M
+   -5%        -59.81M         -59.81M        -104.80M
+   +0%        -11.32M         -11.32M         -12.73M
+   +3%         17.02M          17.02M          43.02M
+   +5%         34.28M          34.28M          76.77M
+  +10%         73.62M          73.62M         154.41M
+
+Cambio anual del depósito al renovar (precio 0%)
+  2 a -5%: depósito a devolver 361.00M, cobro neto 136.80M, TIR +12.08%
+  2 a +0%: depósito a devolver 400.00M, cobro neto 97.80M, TIR -5.38%
+  4 a -5%: depósito a devolver 325.80M, cobro neto 172.00M, TIR +11.86%
+  4 a +0%: depósito a devolver 400.00M, cobro neto 97.80M, TIR -3.06%
+  4 a +5%: depósito a devolver 486.20M, cobro neto 11.60M, TIR -44.58%
+Designada, 2 viv., 2 a, +0%/año: cashIn 144.20M, imp. ganancia 0.00M, TIR -18.19%
+Designada, 2 viv., 2 a, +5%/año: cashIn 144.20M, imp. ganancia 1.30M, TIR +0.64%
+Designada, 3 viv., 2 a, +5%/año: cashIn 164.20M, imp. ganancia 0.00M, TIR -5.25%

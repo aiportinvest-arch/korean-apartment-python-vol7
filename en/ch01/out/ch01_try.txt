@@ -1,0 +1,20 @@
+| Group | Screens | Menu names | 'All tools' cards |
+|---|---:|---|---|
+| Market | 5 | Market map, Market board, Regional market, Seoul apartments, Gyeonggi apartments | yes |
+| Decide | 4 | Purchase, Loan and DSR, Jeonse and rent, Taxes and costs | yes |
+| Invest | 5 | Gap investing, Court auction, Public sale, New-home sales, Redevelopment | yes |
+| Listed property | 5 | Ranking race, Stock profile, Stock comparison, Rate sensitivity, Versus house prices | yes |
+| Evidence | 3 | Data and updates, Method, Limits and disclaimer | no |
+
+Build-script MENU alone: 15; with extension modules: 22 (19 tools shown as cards + 3 evidence)
+Sidebar group order (on Regional market): Market > Decide > Invest > Listed property > Evidence
+Sidebar group order (on Loan and DSR): Decide > Market > Invest > Listed property > Evidence
+
+[Regional market] before build ['h1', 'lead', 'tm', 'reel']
+[Regional market] after build  ['h1', 'lead', 'reel', 'tm']
+
+[Purchase] before build ['h1', 'lead', 'reel', 'card', 'tm', 'reel']
+[Purchase] after build  ['h1', 'lead', 'reel', 'reel', 'card', 'tm']
+
+[Home] before build ['h1', 'wrap', 'note', 'tm', 'reel']
+[Home] after build  ['h1', 'wrap', 'reel', 'note', 'tm']

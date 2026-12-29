@@ -1,0 +1,18 @@
+precio mínimo tras 0 rondas desiertas: KRW 500M
+precio mínimo tras 1 rondas desiertas: KRW 400M
+precio mínimo tras 2 rondas desiertas: KRW 320M
+depósito de oferta (10% del mínimo tras 2 rondas): KRW 32M
+
+| Oferta | Oferta/avalúo | Desembolso total | Ganancia sin impuestos | Rendimiento |
+|---:|---:|---:|---:|---:|
+| KRW 320M | 64% | KRW 341.2M | KRW 156.8M | 46.0% |
+| KRW 360M | 72% | KRW 381.6M | KRW 116.4M | 30.5% |
+| KRW 400M | 80% | KRW 422M | KRW 76M | 18.0% |
+| KRW 440M | 88% | KRW 462.4M | KRW 35.6M | 7.7% |
+
+oferta de equilibrio KRW 475.25M (oferta/avalúo 95.0%)
+oferta KRW 360M, mercado KRW 450M: ganancia KRW 66.6M (17.5%)
+oferta KRW 360M + depósito asumido KRW 80M: desembolso KRW 461.6M, ganancia KRW 36.4M (7.9%)
+oferta KRW 360M, desalojo/reparación/cuotas en 0: ganancia KRW 134.4M (37.0%)
+
+con rebaja del 30%: 0x KRW 500M, 1x KRW 350M, 2x KRW 245M, 3x KRW 171.5M

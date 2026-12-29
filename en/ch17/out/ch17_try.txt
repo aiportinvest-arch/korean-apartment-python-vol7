@@ -1,0 +1,26 @@
+Repayment types (loan KRW 400M, 30 years, 4.88%)
+  annuity           first KRW 2.12M  last KRW 2.12M  interest KRW 362.50M
+  equal principal   first KRW 2.74M  last KRW 1.12M  interest KRW 293.61M
+  grace (12 mo)     first KRW 1.63M  last KRW 2.15M  interest KRW 367.88M
+  graduated +4%/yr  first KRW 1.30M  last KRW 4.07M  interest KRW 477.89M
+
+LTV limit KRW 320.00M · region cap KRW 600.00M
+DSR 38.7% · DSR 40% limit KRW 413.56M
+maximum loan = KRW 320.00M (the KRW 400M input exceeds it: loan_over_limit)
+
+Rate ladder: base KRW 2.12M, one 0.25-point step KRW 0.06M
+  6.38% +KRW 0.38M, 6.13% +KRW 0.31M, 5.88% +KRW 0.25M, 5.63% +KRW 0.19M
+  5.38% +KRW 0.12M, 5.13% +KRW 0.06M, 4.63% −KRW 0.06M, 4.38% −KRW 0.12M
+  4.13% −KRW 0.18M, 3.88% −KRW 0.24M, 3.63% −KRW 0.29M, 3.38% −KRW 0.35M
+
+First monthly payment, rate x loan (KRW million)
+  rate  |     280 |     340 |     400 |     460 |     520
+  3.88% |    1.32 |    1.60 |    1.88 |    2.16 |    2.45
+  4.38% |    1.40 |    1.70 |    2.00 |    2.30 |    2.60
+  4.88% |    1.48 |    1.80 |    2.12 |    2.44 |    2.75
+  5.38% |    1.57 |    1.90 |    2.24 |    2.58 |    2.91
+  5.88% |    1.66 |    2.01 |    2.37 |    2.72 |    3.08
+
+Rate fan: mean monthly change +0.0331 points
+  5/50/95% after 12 months = 4.57% / 5.28% / 6.08%
+paths ending at or below the 3.88% refinance line: 0 of 500 = 0%

@@ -1,0 +1,22 @@
+Precio 500M, jeonse 400M, sin préstamo, 2 viviendas, zona no designada (KRW)
+adquisición 5.00M + educación 0.50M + rural 0.00M, corredor 2.00M (con IVA 2.20M)
+impuesto de tenencia (oficial 350M), wones al año:
+  predial 345,000 + urbano 294,000 + educación 69,000 = 708,000
+dinero propio (a mano, sin IVA) 107.50M, con IVA 107.70M
+
+prec/2 a  prec. venta  corr. venta  neto (mano)  s/ dinero
+   +10%       550.00M    2.20M         38.88M     +36.2%
+    +0%       500.00M    2.00M        -10.92M     -10.2%
+   -10%       450.00M    1.80M        -60.72M     -56.5%
+   -20%       400.00M    1.60M       -110.52M    -102.8%
+
+gapRisk: ratio jeonse 80.0%, caída del precio hasta el depósito 20.0%
+  jeonse -0%: devolver 0.00M, jeonse -10%: devolver 40.00M, jeonse -20%: devolver 80.00M
+gapWorstCase (zona no designada):
+  venta -10% jeonse -10%: valor 450.00M, devolver 40.00M, capital 50.00M, cashIn 105.50M
+  venta -20% jeonse -10%: valor 400.00M, devolver 40.00M, capital 0.00M, cashIn 105.50M
+  venta -20% jeonse -20%: valor 400.00M, devolver 80.00M, capital 0.00M, cashIn 105.50M
+gapWorstCase (zona designada):
+  venta -10% jeonse -10%: valor 450.00M, devolver 40.00M, capital 50.00M, cashIn 142.00M
+  venta -20% jeonse -10%: valor 400.00M, devolver 40.00M, capital 0.00M, cashIn 142.00M
+  venta -20% jeonse -20%: valor 400.00M, devolver 80.00M, capital 0.00M, cashIn 142.00M

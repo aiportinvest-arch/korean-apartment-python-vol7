@@ -1,0 +1,36 @@
+public sale minimum price by failed rounds (minPriceAfter, onbid)
+  0: KRW 1,000.00M, 1: KRW 900.00M, 2: KRW 800.00M, 3: KRW 700.00M
+  4: KRW 600.00M, 5: KRW 500.00M, 6: KRW 500.00M, 8: KRW 500.00M
+  2025 seized property, all uses, ratios of totals:
+  winning/appraisal 37.7% · minimum/appraisal 34.3% · winning/minimum 109.9%
+  (the screen's average winning ratio is 57.09%, and 111.23% of the minimum bid)
+
+score (8 years without a home, 3 dependents, 10-year account):
+  homeless 18 · dependents 20 · account 12 · total 50 / 84
+  with a 4-year spouse account: account 15 (maximum 17) · total 53
+  model chance at 50 points: 2:1 → 92.1%, 5:1 → 45.9%, 46.44:1 → 0.1%
+  model chance at 70 points: 2:1 → 100.0%, 5:1 → 99.9%, 46.44:1 → 68.3%
+
+new home: down KRW 90.00M / interim KRW 540.00M / balance KRW 270.00M
+  first short in month 4 · largest shortfall KRW 164.49M
+  curve every 6 months (month: cash)
+  0: KRW 75.00M, 6: KRW 2.34M, 12: −KRW 63.29M, 18: −KRW 94.91M
+  24: −KRW 164.49M, 30: −KRW 163.40M
+  interim loan left at move-in KRW 324.00M (the curve never repays it)
+  with interest deferred, largest shortfall KRW 150.00M
+
+reconstruction: proportional rate 120.0% · rights value KRW 600.00M
+  contribution KRW 200.00M · levy KRW 2.00M
+  delay +0: 8 years · finance KRW 288.00M · invested KRW 1,390.00M
+    net KRW 410.00M · 29.5%
+  delay +3: 11 years · finance KRW 396.00M · invested KRW 1,498.00M
+    net KRW 302.00M · 20.2%
+  delay +6: 14 years · finance KRW 504.00M · invested KRW 1,606.00M
+    net KRW 194.00M · 12.1%
+  change in the after-project total: rate, contribution, net
+    -20%: 84.0%, KRW 380.00M, KRW 230.00M
+    -10%: 102.0%, KRW 290.00M, KRW 320.00M
+    +0%: 120.0%, KRW 200.00M, KRW 410.00M
+    +10%: 138.0%, KRW 110.00M, KRW 500.00M
+    +20%: 156.0%, KRW 20.00M, KRW 590.00M
+  with delayYears=2 the base net is still KRW 410.00M (input delay ignored)

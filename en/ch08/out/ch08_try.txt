@@ -1,0 +1,18 @@
+minimum price after 0 failed rounds: KRW 500M
+minimum price after 1 failed rounds: KRW 400M
+minimum price after 2 failed rounds: KRW 320M
+bid deposit (10% of the 2-round minimum): KRW 32M
+
+| Bid | Bid/appraisal | Total outlay | Pre-tax profit | Return |
+|---:|---:|---:|---:|---:|
+| KRW 320M | 64% | KRW 341.2M | KRW 156.8M | 46.0% |
+| KRW 360M | 72% | KRW 381.6M | KRW 116.4M | 30.5% |
+| KRW 400M | 80% | KRW 422M | KRW 76M | 18.0% |
+| KRW 440M | 88% | KRW 462.4M | KRW 35.6M | 7.7% |
+
+break-even bid KRW 475.25M (bid/appraisal 95.0%)
+bid KRW 360M, market KRW 450M: profit KRW 66.6M (17.5%)
+bid KRW 360M + assumed deposit KRW 80M: outlay KRW 461.6M, profit KRW 36.4M (7.9%)
+bid KRW 360M, eviction/repair/fees left at 0: profit KRW 134.4M (37.0%)
+
+with a 30% cut: 0x KRW 500M, 1x KRW 350M, 2x KRW 245M, 3x KRW 171.5M

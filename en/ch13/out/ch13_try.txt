@@ -1,0 +1,37 @@
+57 rules:
+  53 officially confirmed
+   2 statute structure checked, value derived
+   1 needs checking (partly confirmed)
+   1 needs checking (unconfirmed)
+
+[sentence per screen]
+  Purchase: Values used here that are less fully checked: Local Tax Act §13-2 (statute structure checked, value derived)
+  Court auction: Values used here that are less fully checked: Price cut after a failed auction differs by court (20%, 30%) (needs checking (unconfirmed))
+  Public sale: (no sentence)
+  Gap investing: (no sentence)
+  Jeonse/rent: (no sentence)
+  Loan: (no sentence)
+  New-home sale: (no sentence)
+  Redevelopment: (no sentence)
+  Tax 1: one home 84㎡: (no sentence)
+  Tax 1: one home 120㎡: (no sentence)
+  Tax 1: 2nd home, zone: Values used here that are less fully checked: Local Tax Act §13-2 (statute structure checked, value derived)
+  Tax 2: holding: (no sentence)
+  Tax 3: sale: (no sentence)
+
+[less-checked rules that no screen passes to ruleNote]
+  acqEduRatio (statute structure checked, value derived)
+  tempTwoHomeDeadlineYears (needs checking (partly confirmed))
+
+['confirmed' rules whose source sentence carries a caveat]
+  stressRatePct: ['secondary']
+  acqNongteukPct: ['unconfirmed', 'could not confirm']
+  onbidDiscountPct: ['summary only']
+
+[same status, different wording]
+  struct:
+    under results 'statute structure checked, value derived'
+    data screen   'needs checking (derived from formula)'
+
+[with the data screen wording]
+  Purchase: Values used here that are less fully checked: Local Tax Act §13-2 (needs checking (derived from formula))

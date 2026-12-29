@@ -1,0 +1,12 @@
+Assumptions: price 600M, loan 300M at 4.0% for 30 years (annuity), held 5 years, price change 0%/yr, deposit 2.5%, moving and repair 3M
+Buying costs KRW 12.39M = acquisition+education tax KRW 6.60M + broker (with VAT) KRW 2.64M + stamp duty KRW 0.15M + moving and repair KRW 3.00M
+Own cash KRW 312.39M, first payment KRW 1,432,246, year-1 holding tax KRW 486,240
+  Price change         KRW 0.00M
+  Buying costs         −KRW 12.39M
+  Loan interest        −KRW 57.28M
+  Holding tax          −KRW 2.43M
+  Selling broker fee   −KRW 2.64M
+  Capital gains tax    KRW 0.00M
+  sum −KRW 74.74M, netGain −KRW 74.74M, difference KRW 0.000000
+Annualized return -4.58%, against deposit -7.08%p
+Yearly price growth that matches a 2.5% deposit (breakevenGrowth) 3.78%, over 5 years 20.4%

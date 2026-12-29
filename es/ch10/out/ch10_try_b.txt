@@ -1,0 +1,6 @@
+Cambio de equilibrio del total posterior: +8.88%  (total 130,650M)
+Precio de equilibrio tras la entrega: 1,291.29M (91.29M sobre los 1,200M supuestos)
+Los valores iniciales llegan al equilibrio a los 19.39 años en total (base 8, margen de atraso 11.39 años)
+Precio de la vivienda nueva 600M: aporte -85.71M (negativo = devolución), ganancia neta base 208.71M
+Plazo de la primera fila con delayYears=3: 8 años
+Gravamen por socio 21M; con 1,000 socios 21,000M en total (no se muestra en pantalla)

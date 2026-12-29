@@ -1,0 +1,18 @@
+rent = (jeonse - deposit) x 5.33% / 12 = KRW 2.26M  · legal cap 5.00%
+  by rate: 4.33% KRW 1.83M, 5.33% KRW 2.26M, 6.33% KRW 2.68M
+tenant: jeonse/month KRW 1.72M · rent/month KRW 1.43M · gap −KRW 0.30M
+  implied conversion 3.07%
+deposit safety: jeonse ratio 51.4% · price drop to the deposit 48.6%
+landlord: income/yr KRW 21.00M · invested KRW 986.00M · yield 2.13%
+
+acquisition 2.3333% = KRW 18.67M · education KRW 1.87M
+  rural 0 (85 m2 or less) · total KRW 20.53M
+property tax base KRW 405.00M -> tax KRW 0.79M · urban levy KRW 0.57M
+  education KRW 0.16M · total KRW 1.51M
+comprehensive tax base KRW 0.00M (under the KRW 1,200M deduction: not taxed)
+sale KRW 1,200.00M: gain KRW 370.00M · taxable gain KRW 0.00M
+  deduction 0% · base KRW 0.00M · tax KRW 0.00M + local KRW 0.00M
+sale KRW 1,500.00M: gain KRW 670.00M · taxable gain KRW 134.00M
+  deduction 40% · base KRW 77.90M · tax KRW 12.94M + local KRW 1.29M
+sale broker fee KRW 3.20M (rate 0.4%) + VAT KRW 0.32M
+  lease fee KRW 1.50M (rate 0.3%) · stamp duty KRW 0.15M

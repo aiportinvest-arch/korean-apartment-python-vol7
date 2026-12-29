@@ -1,0 +1,17 @@
+| Uso | Vendidos | Proporción media | Razón de totales | Mínimos/avalúos | Control % vendido | Control ofertas/venta |
+|---|---:|---:|---:|---:|---:|---:|
+| Todos | 8,793 | 57.1% | 37.7% | 34.3% | 61.43% | 2.06 |
+| Edificios residenciales | 1,564 | 64.3% | 58.7% | 54.6% | 56.46% | 2.65 |
+| Apartamento | 523 | 76.4% | 80.1% | 75.5% | 61.38% | 3.87 |
+| Adosadas y multiplex | 375 | 60.7% | 45.5% | 41.3% | 54.99% | 2.07 |
+| Unifamiliar y multifam. | 279 | 55.6% | 43.4% | 40.1% | 67.39% | 1.69 |
+| Comercio y oficinas | 31 | 48.5% | 23.2% | 20.3% | 40.26% | 1.39 |
+| Terreno edificable | 655 | 62.6% | 27.4% | 24.9% | 76.43% | 2.08 |
+
+Todos: proporción media 57.09%, pero precios de adjudicación / avalúos = 37.73%
+Todos: media sobre el mínimo 111.23% / precios de adjudicación / mínimos = 109.93%
+-> Cuanto más baja la proporción a la que se venden los bienes grandes, más cae la razón de totales bajo la media.
+
+Punto de apartamentos: x = 75.5% (razón de totales), y = 76.4% (media por bien) -> misma definición: y = 80.1%
+
+[3 bienes de ejemplo] proporciones [40, 80, 90]% -> media 70.0%, razón de totales 50.0%

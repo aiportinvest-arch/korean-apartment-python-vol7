@@ -1,0 +1,9 @@
+test_kr.js: KR engine tests: 107 passed, 0 failed, 107 total
+  casos calculados a mano: 19, fallidos: 0
+acq    casos 168, diferencias 0
+prop   casos  14, diferencias 0
+jb     casos  16, diferencias 0
+cgt    casos 128, diferencias 0
+fee    casos   9, diferencias 0
+stamp  casos   9, diferencias 0
+total 344 casos, diferencias 0

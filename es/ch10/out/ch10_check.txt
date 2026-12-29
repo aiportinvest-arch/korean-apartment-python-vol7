@@ -1,0 +1,11 @@
+igual  valores iniciales          ratio 120.00%  aporte 200.00M  neta 410.00/302.00/194.00M  máx. dif. 0.00e+00
+igual  caso de ejemplo            ratio 114.29%  aporte 214.29M  neta -91.29/-187.29/-283.29M  máx. dif. 0.00e+00
+igual  costo del proyecto 50,000M ratio 100.00%  aporte 300.00M  neta -177.00/-273.00/-369.00M  máx. dif. 0.00e+00
+igual  precio 600M (devolución)   ratio 114.29%  aporte -85.71M  neta 208.71/112.71/16.71M  máx. dif. 0.00e+00
+igual  delayYears=3               ratio 114.29%  aporte 214.29M  neta -91.29/-187.29/-283.29M  máx. dif. 0.00e+00
+igual  1,000 socios               ratio 114.29%  aporte 214.29M  neta -91.29/-187.29/-283.29M  máx. dif. 0.00e+00
+igual  valor posterior -20%       ratio 80.00%  aporte 420.00M  neta -297.00/-393.00/-489.00M  máx. dif. 0.00e+00
+igual  valor posterior -10%       ratio 97.14%  aporte 317.14M  neta -194.14/-290.14/-386.14M  máx. dif. 0.00e+00
+igual  valor posterior +10%       ratio 131.43%  aporte 111.43M  neta 11.57/-84.43/-180.43M  máx. dif. 0.00e+00
+igual  valor posterior +20%       ratio 148.57%  aporte 8.57M  neta 114.43/18.43/-77.57M  máx. dif. 0.00e+00
+10 casos, 70 valores: 0 casos con discrepancias

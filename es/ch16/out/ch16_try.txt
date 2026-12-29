@@ -1,0 +1,29 @@
+eok: 12 eok 3,000 man | 9 eok 5,000 man | 31 eok 2,800 man | -2,500 man | 5,000 man | 0 | –
+
+Con jeonse, 5 enlaces:
+  /ko/tools/purchase/?price=152000&jeonse=88000&area=84.97
+  /ko/tools/gap-investment/?price=152000&jeonse=88000&area=84.97
+  /ko/tools/jeonse-wolse/?price=152000&jeonse=88000&area=84.97
+  /ko/tools/mortgage/?price=152000&jeonse=88000&area=84.97
+  /ko/tools/tax-cost/?price=152000&jeonse=88000&area=84.97
+Sin jeonse: 4 enlaces
+campos llenos en purchase -> {'P': '152000', 'area': '84.97'}
+campos llenos en mortgage -> {'P': '152000'}
+campos llenos en tax-cost -> {'a_price': '152000', 'a_area': '84.97'}
+campos llenos en purchase -> {}
+  Seúl>Gangnam-gu                            regulada True
+  Gyeonggi>Gyeongbu-1>Seongnam-si>Bundang-gu regulada True
+  Gyeonggi>Seongnam-si                       regulada False
+  Gyeonggi>Suwon-si>Gwonseon-gu              regulada False
+  Gyeonggi>East-1>Guri-si                    regulada True
+  Gyeonggi>Hwaseong-si>Dongtan-gu            regulada True
+  Gyeonggi>Hwaseong-si                       regulada False
+
+Promedio de 6 meses: 453.7 ventas
+  mes 06  680 ventas  +49.9% -> ('sube', 29)
+  mes 07  735 ventas  +62.0% -> ('sube', 34)
+  mes 08  533 ventas  +17.5% -> ('sube', 13)
+  mes 09  415 ventas   -8.5% -> ('baja', 8)
+  mes 10  351 ventas  -22.6% -> ('baja', 15)
+  mes 11    8 ventas  -98.2% -> ('baja', 34)
+Redondeo: x=-29% tope 60 -> Python ('baja', 18) / Math.round ('baja', 19)

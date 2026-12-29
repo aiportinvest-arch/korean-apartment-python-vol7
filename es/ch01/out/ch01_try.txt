@@ -1,0 +1,20 @@
+| Grupo | Pantallas | Nombres en el menú | Tarjetas en 'Todas las herramientas' |
+|---|---:|---|---|
+| Mercado | 5 | Mapa del mercado, Tablero del mercado, Mercado regional, Apartamentos de Seúl, Apartamentos de Gyeonggi | sí |
+| Decidir | 4 | Compra, Préstamo y DSR, Jeonse y alquiler, Impuestos y costos | sí |
+| Invertir | 5 | Inversión gap, Subasta judicial, Venta pública, Vivienda nueva, Reurbanización | sí |
+| Inmobiliario cotizado | 5 | Carrera de posiciones, Perfil de la acción, Comparación de acciones, Sensibilidad a tasas, Frente al precio de la vivienda | sí |
+| Evidencia | 3 | Datos y actualización, Método, Límites y aviso | no |
+
+Solo con MENU del script: 15; con los módulos de extensión: 22 (19 herramientas en tarjetas + 3 de evidencia)
+Orden de grupos en la barra lateral (en Mercado regional): Mercado > Decidir > Invertir > Inmobiliario cotizado > Evidencia
+Orden de grupos en la barra lateral (en Préstamo y DSR): Decidir > Mercado > Invertir > Inmobiliario cotizado > Evidencia
+
+[Mercado regional] antes de construir   ['h1', 'lead', 'tm', 'reel']
+[Mercado regional] después de construir ['h1', 'lead', 'reel', 'tm']
+
+[Compra] antes de construir   ['h1', 'lead', 'reel', 'card', 'tm', 'reel']
+[Compra] después de construir ['h1', 'lead', 'reel', 'reel', 'card', 'tm']
+
+[Inicio] antes de construir   ['h1', 'wrap', 'note', 'tm', 'reel']
+[Inicio] después de construir ['h1', 'wrap', 'reel', 'note', 'tm']

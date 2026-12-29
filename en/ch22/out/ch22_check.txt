@@ -1,0 +1,33 @@
+match refi_cash monthly saving     python        207.117  engine        207.117
+match refi_cash break-even (mo)    python             29  engine             29
+match refi_cash new-loan interest  python    454957.7549  engine    454957.7549
+match refi_roll monthly saving     python       166.7546  engine       166.7546
+match refi_roll break-even (mo)    python             36  engine             36
+match refi_roll new-loan interest  python    463488.2128  engine    463488.2128
+match refi_keep monthly saving     python       135.7722  engine       135.7722
+match refi_keep break-even (mo)    python             45  engine             45
+match refi_keep new-loan interest  python    400577.7195  engine    400577.7195
+match rental_RX NOI                python        16620.0  engine          16620
+match rental_RX DS                 python     18878.7917  engine     18878.7917
+match rental_RX CFBT               python     -2258.7917  engine     -2258.7917
+match rental_RX DSCR               python         0.8804  engine         0.8804
+match rental_RX breakevenOccupancy python       102.5293  engine       102.5293
+match rental_RX leverageSpread     python        -2.8506  engine        -2.8506
+     rental_RX ledger check: engine transferOK=True reconcileOK=True
+match rental_OHIO NOI              python      1631.8061  engine      1631.8061
+match rental_OHIO DS               python     19548.7699  engine     19548.7699
+match rental_OHIO CFBT             python    -17916.9638  engine    -17916.9638
+match rental_OHIO DSCR             python         0.0835  engine         0.0835
+match rental_OHIO breakevenOccupancy python       234.8695  engine       234.8695
+match rental_OHIO leverageSpread   python        -8.1444  engine        -8.1444
+     rental_OHIO ledger check: engine transferOK=True reconcileOK=True
+match reit after-tax amount        python    144534.6097  engine    144534.6097
+match reit IRR(%)                  python          5.577  engine          5.577
+match reit share of net worth(%)   python           16.8  engine           16.8
+match reit_vnq after-tax amount    python     163706.706  engine     163706.706
+match reit_vnq IRR(%)              python         6.9002  engine         6.9002
+match reit_vnq share of net worth(%) python           16.8  engine           16.8
+
+Engine only: REIT screen direct ownership IRR 5.36%, money back per $1 2.17, cash in $84,000
+Engine only: rental defaults, 7-year hold (exit cap 6%) IRR None, money back per $1 -3.58, sale price $33,449, net sale cash $-176,237
+Mismatches: 0

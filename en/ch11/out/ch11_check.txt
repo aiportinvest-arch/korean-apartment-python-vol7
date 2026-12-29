@@ -1,0 +1,9 @@
+test_kr.js: KR engine tests: 107 passed, 0 failed, 107 total
+  items sourced as hand calculation: 19, failed: 0
+acq    cases 168, mismatches 0
+prop   cases  14, mismatches 0
+jb     cases  16, mismatches 0
+cgt    cases 128, mismatches 0
+fee    cases   9, mismatches 0
+stamp  cases   9, mismatches 0
+total 344 cases, mismatches 0

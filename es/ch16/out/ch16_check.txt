@@ -1,0 +1,18 @@
+173 rutas de Seúl y Gyeonggi: kr.js True 88, Python True 88, distintas 0
+Nombres finales de Gyeonggi con True: Gyeongbu-1>Gwacheon-si, Gyeongbu-1>Uiwang-si, Gwacheon-si, Gwangmyeong-si, Guri-si, East-1>Guri-si, East-1>Hanam-si, Costa Oeste>Gwangmyeong-si, Seongnam-si>Bundang-gu, Seongnam-si>Sujeong-gu, Seongnam-si>Jungwon-gu, Suwon-si>Yeongtong-gu, Suwon-si>Jangan-gu, Suwon-si>Paldal-gu, Anyang-si>Dongan-gu, Yongin-si>Giheung-gu, Yongin-si>Suji-gu, Uiwang-si, Hanam-si, Hwaseong-si>Dongtan-gu
+
+1434 filas de complejos (todas las páginas de distrito y ciudad)
+ventas        contratos     razón      filas
+3 o más       0             en blanco     75
+3 o más       1             en blanco    127
+3 o más       2 o más       visible     1173
+3 o más       2 o más       en blanco      1
+menos de 3    0             en blanco     20
+menos de 3    1             en blanco     20
+menos de 3    2 o más       visible       13
+menos de 3    2 o más       en blanco      5
+/ko/tools/purchase/          campos {'P': True, 'area': True}  carga seoul_prefill.js True
+/ko/tools/gap-investment/    campos {'P': True, 'J': True, 'area': True}  carga seoul_prefill.js True
+/ko/tools/jeonse-wolse/      campos {'P': True, 'j': True}  carga seoul_prefill.js True
+/ko/tools/mortgage/          campos {'P': True}  carga seoul_prefill.js True
+/ko/tools/tax-cost/          campos {'a_price': True, 'a_area': True}  carga seoul_prefill.js True

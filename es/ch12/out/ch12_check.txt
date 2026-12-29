@@ -1,0 +1,7 @@
+test_engine.js: JS engine tests: 96 passed, 0 failed, 96 total
+  pruebas con PMI en el nombre: 5, fallidas: 0
+mort   54 casos x 7 valores, diferencias: 0
+item  216 casos x 3 valores, diferencias: 0
+sale  144 casos x 4 valores, diferencias: 0
+diferencias en los 414 casos: 0
+Comprobación del tope SALT: [40400, 40400.0, 30400.1, 11900.0]

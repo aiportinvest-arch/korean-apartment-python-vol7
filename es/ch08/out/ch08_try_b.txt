@@ -1,0 +1,21 @@
+[valores iniciales] KRW 1,000M, 2 rondas desiertas, oferta KRW 680M, desalojo 5M, reparación 20M, 6 meses, 2 viviendas
+  precio mín. 640,000,000 depósito 64,000,000 impuestos de adquisición 11,469,084
+  sin impuestos 278,530,916 CGT 212,543,805(short1y) con impuestos 65,987,111 ROE 9.2%
+  oferta máxima para una meta del 10% 663,904,202
+  oferta 60%: con impuestos KRW 85.51M ROE 13.5%
+  oferta 70%: con impuestos KRW 61.07M ROE 8.3%
+  oferta 80%: con impuestos KRW 36.30M ROE 4.3%
+  oferta 90%: con impuestos KRW 11.19M ROE 1.2%
+  oferta 100%: con impuestos KRW -63.00M ROE -6.0%
+
+[ejemplo del libro en el motor] KRW 500M, 2 rondas, desalojo+reparación 15M, cuotas 3M, 6 meses, 1 vivienda, venta 0.4%
+  oferta 320M: adq. KRW 3.52M, sin imp. KRW 156.48M, 
+        CGT KRW 118.56M(short1y), con imp. KRW 37.92M, ROE 11.1%
+  oferta 360M: adq. KRW 3.96M, sin imp. KRW 116.04M, 
+        CGT KRW 87.43M(short1y), con imp. KRW 28.61M, ROE 7.5%
+  oferta 400M: adq. KRW 4.40M, sin imp. KRW 75.60M, 
+        CGT KRW 56.29M(short1y), con imp. KRW 19.31M, ROE 4.6%
+  oferta 440M: adq. KRW 4.84M, sin imp. KRW 35.16M, 
+        CGT KRW 25.15M(short1y), con imp. KRW 10.01M, ROE 2.2%
+  oferta máx., ganancia cero con impuestos KRW 474.78M, meta 10% KRW 331.28M
+  los mismos 360M durante 24 meses: CGT KRW 26.73M(progressive), con imp. KRW 89.31M, ROE 23.4%

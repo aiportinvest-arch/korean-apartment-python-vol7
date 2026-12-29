@@ -1,0 +1,14 @@
+rules_kr.json checked on 2026-11-11
+| Case | Engine max loan | Python | Engine DSR | DSR 40% limit | Screen |
+|---|---:|---:|---:|---:|---|
+| Loan defaults | KRW 320M | KRW 320M | 38.7% | KRW 413.56M | KRW 320M, 38.7% |
+| Price KRW 2,000M | KRW 400M | KRW 400M | 38.7% | KRW 413.56M | KRW 400M, 38.7% |
+| Income KRW 50M | KRW 229.75M | KRW 229.75M | 69.6% | KRW 229.75M | KRW 229.75M, 69.6% |
+| One home, no sale pledge | KRW 0 | KRW 0 | 38.7% | KRW 413.56M | KRW 0, 38.7% |
+| Old debt KRW 40M a year | KRW 0 | KRW 0 | 83.1% | KRW 0 | KRW 0, 83.1% |
+| Not metro, not restricted | KRW 480.62M | KRW 480.62M | 33.3% | KRW 480.62M | KRW 480.62M, 33.3% |
+| Purchase defaults (Seoul) | KRW 413.56M | KRW 413.56M | 42.0% | KRW 413.56M | limit KRW 413.56M, 42.0% |
+| Purchase, old debt KRW 40M | KRW 434.4M | KRW 434.4M | 86.4% | KRW 0 | no over-limit line, 86.4% |
+
+Cases where engine and Python differ by more than KRW 2: 0
+Purchase screen: when the DSR limit is KRW 0, 'dsrMax || Infinity' leaves the LTV limit of KRW 434.4M in place (the loan screen shows KRW 0).

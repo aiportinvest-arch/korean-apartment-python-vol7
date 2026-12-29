@@ -1,0 +1,29 @@
+eok: 12 eok 3,000 man | 9 eok 5,000 man | 31 eok 2,800 man | -2,500 man | 5,000 man | 0 | –
+
+With jeonse, 5 links:
+  /ko/tools/purchase/?price=152000&jeonse=88000&area=84.97
+  /ko/tools/gap-investment/?price=152000&jeonse=88000&area=84.97
+  /ko/tools/jeonse-wolse/?price=152000&jeonse=88000&area=84.97
+  /ko/tools/mortgage/?price=152000&jeonse=88000&area=84.97
+  /ko/tools/tax-cost/?price=152000&jeonse=88000&area=84.97
+Without jeonse: 4 links
+fields filled on purchase -> {'P': '152000', 'area': '84.97'}
+fields filled on mortgage -> {'P': '152000'}
+fields filled on tax-cost -> {'a_price': '152000', 'a_area': '84.97'}
+fields filled on purchase -> {}
+  Seoul>Gangnam-gu                           regulated True
+  Gyeonggi>Gyeongbu-1>Seongnam-si>Bundang-gu regulated True
+  Gyeonggi>Seongnam-si                       regulated False
+  Gyeonggi>Suwon-si>Gwonseon-gu              regulated False
+  Gyeonggi>East-1>Guri-si                    regulated True
+  Gyeonggi>Hwaseong-si>Dongtan-gu            regulated True
+  Gyeonggi>Hwaseong-si                       regulated False
+
+6-month average 453.7 deals
+  month 06  680 deals  +49.9% -> ('up', 29)
+  month 07  735 deals  +62.0% -> ('up', 34)
+  month 08  533 deals  +17.5% -> ('up', 13)
+  month 09  415 deals   -8.5% -> ('down', 8)
+  month 10  351 deals  -22.6% -> ('down', 15)
+  month 11    8 deals  -98.2% -> ('down', 34)
+Rounding difference: x=-29% cap 60 -> Python ('down', 18) / Math.round ('down', 19)

@@ -1,0 +1,53 @@
+[Planes, 4.0%, KRW 300M, 30 años: primera cuota e interés total]
+  annuity primera                Python     1,432,245.89  motor     1,432,245.89  dif 0.0000
+  annuity interés                Python   215,608,519.10  motor   215,608,519.10  dif 0.0000
+  principal primera              Python     1,833,333.33  motor     1,833,333.33  dif 0.0000
+  principal interés              Python   180,500,000.00  motor   180,500,000.00  dif 0.0000
+  grace primera                  Python     1,000,000.00  motor     1,000,000.00  dif 0.0000
+  grace interés                  Python   219,356,297.72  motor   219,356,297.72  dif 0.0000
+  graduated primera              Python       860,328.66  motor       860,328.66  dif 0.0000
+  graduated interés              Python   279,017,752.76  motor   279,017,752.76  dif 0.0000
+[precio KRW 600M, préstamo KRW 300M, +0% al año]
+  costos de compra               Python    12,390,000.00  motor    12,390,000.00  dif 0.0000
+  dinero propio                  Python   312,390,000.00  motor   312,390,000.00  dif 0.0000
+  tenencia año 1                 Python       486,240.00  motor       486,240.00  dif 0.0000
+  ganancia capital+local         Python             0.00  motor             0.00  dif 0.0000
+  ganancia neta                  Python   -74,738,492.59  motor   -74,738,492.59  dif 0.0000
+  rendimiento anualizado (%)     Python            -4.58  motor            -4.58  dif 0.0000
+  alza de equilibrio (%/año)     Python             3.78  motor             3.78  dif 0.0000
+[precio KRW 600M, préstamo KRW 300M, +4% al año]
+  costos de compra               Python    12,390,000.00  motor    12,390,000.00  dif 0.0000
+  dinero propio                  Python   312,390,000.00  motor   312,390,000.00  dif 0.0000
+  tenencia año 1                 Python       488,538.95  motor       488,538.95  dif 0.0000
+  ganancia capital+local         Python             0.00  motor             0.00  dif 0.0000
+  ganancia neta                  Python    54,376,474.63  motor    54,376,474.63  dif 0.0000
+  rendimiento anualizado (%)     Python             2.89  motor             2.89  dif 0.0000
+  alza de equilibrio (%/año)     Python             3.78  motor             3.78  dif 0.0000
+[precio KRW 1,500M, préstamo KRW 600M, +3% al año]
+  costos de compra               Python    64,400,000.00  motor    64,400,000.00  dif 0.0000
+  dinero propio                  Python   964,400,000.00  motor   964,400,000.00  dif 0.0000
+  tenencia año 1                 Python     2,180,724.94  motor     2,180,724.94  dif 0.0000
+  ganancia capital+local         Python     3,658,525.11  motor     3,658,525.11  dif 0.0000
+  ganancia neta                  Python    31,096,913.63  motor    31,096,913.63  dif 0.0000
+  rendimiento anualizado (%)     Python             0.58  motor             0.58  dif 0.0000
+  alza de equilibrio (%/año)     Python             4.32  motor             4.32  dif 0.0000
+[precio KRW 1,500M, préstamo KRW 600M, -2% al año]
+  costos de compra               Python    64,400,000.00  motor    64,400,000.00  dif 0.0000
+  dinero propio                  Python   964,400,000.00  motor   964,400,000.00  dif 0.0000
+  tenencia año 1                 Python     2,168,572.16  motor     2,168,572.16  dif 0.0000
+  ganancia capital+local         Python             0.00  motor             0.00  dif 0.0000
+  ganancia neta                  Python  -342,291,734.14  motor  -342,291,734.14  dif 0.0000
+  rendimiento anualizado (%)     Python            -7.50  motor            -7.50  dif 0.0000
+  alza de equilibrio (%/año)     Python             4.32  motor             4.32  dif 0.0000
+[Cuadrícula de ganancia neta: cambio anual x tasa 3, 4, 5%, en unidades de KRW 10,000]
+  -4%    -17,008    -18,475    -19,958   (dif. máx. con Python KRW 0.0000)
+  -2%    -11,732    -13,199    -14,683   (dif. máx. con Python KRW 0.0000)
+  +0%     -6,007     -7,474     -8,958   (dif. máx. con Python KRW 0.0000)
+  +2%        196     -1,271     -2,755   (dif. máx. con Python KRW 0.0000)
+  +4%      6,905      5,438      3,954   (dif. máx. con Python KRW 0.0000)
+  +6%     14,151     12,684     11,200   (dif. máx. con Python KRW 0.0000)
+[Sensibilidad (sensitivity de engine.js da solo las 3 mayores), en unidades de KRW 10,000]
+  growthPct    sube     +3,040  baja     -2,920
+  loanRatePct  sube     -1,484  baja     +1,467
+  loan         sube       -573  baja       +573
+Mayor diferencia (KRW, o 1e-6 de un por ciento): 0.000000 -> coincide

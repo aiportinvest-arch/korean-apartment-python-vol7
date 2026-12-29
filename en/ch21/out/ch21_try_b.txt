@@ -1,0 +1,25 @@
+[Mortgages] $400,000, 10% down, 7-year hold, tax 1.49%, insurance $1,800, PMI 0.5%
+  A 30-yr 7.11%      P&I $2,422  total/mo $3,218  life int. $511,827
+    7-yr int. $172,115  balance yr 7 $328,688  PMI ends 117/102 mo
+  B 15-yr 6.45%      P&I $3,126  total/mo $3,923  life int. $202,698
+    7-yr int. $136,553  balance yr 7 $233,961  PMI ends 37/31 mo
+  C 30-yr+1pt 6.86%  P&I $2,361  total/mo $3,158  life int. $490,081
+    7-yr int. $165,762  balance yr 7 $327,410  PMI ends 114/99 mo
+  points cost $3,600, breakeven 60 months
+  rate +1pp: P&I $2,669 (+247)
+  price +10%: P&I $2,664 (+242)
+  down 20%: P&I $2,153 (-269)
+[Rate sensitivity] budget $3,200, home $400,000, 20% down, cap rate 6%
+  5.11%: max price $545,599, PITI at $400k $2,386,
+         loan constant 6.52%, spread -0.52pp, DSCR 1.15
+  6.11%: max price $500,427, PITI at $400k $2,588,
+         loan constant 7.28%, spread -1.28pp, DSCR 1.03
+  7.11%: max price $460,495, PITI at $400k $2,799,
+         loan constant 8.07%, spread -2.07pp, DSCR 0.93
+  8.11%: max price $425,191, PITI at $400k $3,019,
+         loan constant 8.90%, spread -2.90pp, DSCR 0.84
+  9.11%: max price $393,952, PITI at $400k $3,247,
+         loan constant 9.75%, spread -3.75pp, DSCR 0.77
+[Market board 06] $300,000 in 2021 Q2: US FHFA index 509.50 → 719.87
+  today $423,868 (+41.3%)
+[Market map] California monthly P&I + tax ÷ income = 53.0%

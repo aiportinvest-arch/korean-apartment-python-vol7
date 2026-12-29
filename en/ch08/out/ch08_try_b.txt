@@ -1,0 +1,21 @@
+[screen defaults] KRW 1,000M, 2 failed rounds, bid KRW 680M, eviction 5M, repair 20M, 6 months, 2 homes
+  min price 640,000,000 deposit 64,000,000 acquisition taxes 11,469,084
+  pre-tax 278,530,916 CGT 212,543,805(short1y) after-tax 65,987,111 ROE 9.2%
+  maximum bid for a 10% target 663,904,202
+  bid 60%: after-tax KRW 85.51M ROE 13.5%
+  bid 70%: after-tax KRW 61.07M ROE 8.3%
+  bid 80%: after-tax KRW 36.30M ROE 4.3%
+  bid 90%: after-tax KRW 11.19M ROE 1.2%
+  bid 100%: after-tax KRW -63.00M ROE -6.0%
+
+[main-book example on the engine] KRW 500M, 2 rounds, eviction+repair 15M, fees 3M, 6 months, 1 home, sell 0.4%
+  bid 320M: acq. KRW 3.52M, pre-tax KRW 156.48M, 
+        CGT KRW 118.56M(short1y), after-tax KRW 37.92M, ROE 11.1%
+  bid 360M: acq. KRW 3.96M, pre-tax KRW 116.04M, 
+        CGT KRW 87.43M(short1y), after-tax KRW 28.61M, ROE 7.5%
+  bid 400M: acq. KRW 4.40M, pre-tax KRW 75.60M, 
+        CGT KRW 56.29M(short1y), after-tax KRW 19.31M, ROE 4.6%
+  bid 440M: acq. KRW 4.84M, pre-tax KRW 35.16M, 
+        CGT KRW 25.15M(short1y), after-tax KRW 10.01M, ROE 2.2%
+  max bid, zero after-tax profit KRW 474.78M, 10% target KRW 331.28M
+  same 360M held 24 months: CGT KRW 26.73M(progressive), after-tax KRW 89.31M, ROE 23.4%

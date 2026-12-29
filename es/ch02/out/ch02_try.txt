@@ -1,0 +1,11 @@
+Columna hecha a mano: último valor 112.392 (2025-09, celda 39), 1 celda vacía omitida
+  variación de 1 año +3.66%, media de 3 años +3.66% (= 1.003^12 - 1 = 3.66%)
+
+Seúl: variación de 1 año +11.72% / media de 3 años +7.4% (valor pasado, no un pronóstico)
+Todo el país: precio KRW 329 millones, jeonse KRW 227.89 millones -> casillas 32,900 / 22,800 (KRW 10,000) · razón en la línea de nota 69.3% (estadística 69.3%)
+Seúl: precio KRW 1,086 millones, jeonse KRW 557.57 millones -> casillas 108,600 / 55,800 (KRW 10,000) · razón en la línea de nota 51.4% (estadística 51.3%)
+
+Viviendas sin vender en el país (suma de 16 filas de total provincial) 65,941
+Sumando tal cual las 17 celdas de sin vender de la tabla provincial del inicio: 69,395 (los 3,454 de Gwangju y Jeonnam contados dos veces)
+
+KRW 500 millones en octubre de 2022 -> según el índice nacional, hoy unos KRW 470.65 millones (-5.9%)

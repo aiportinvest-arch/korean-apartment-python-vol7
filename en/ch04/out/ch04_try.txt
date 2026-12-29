@@ -1,0 +1,10 @@
+Assumptions: loan KRW 300M, 30 years, sale after 5 years, price KRW 600M
+  3.0%: monthly KRW 1,264,812, paid in 5 years KRW 75.89M (interest KRW 42.61M, principal KRW 33.28M), balance after 5 years KRW 266.72M, main-book formula cost KRW 62.01M = 10.3% of price
+  4.0%: monthly KRW 1,432,246, paid in 5 years KRW 85.93M (interest KRW 57.28M, principal KRW 28.66M), balance after 5 years KRW 271.34M, main-book formula cost KRW 76.68M = 12.8% of price
+  5.0%: monthly KRW 1,610,465, paid in 5 years KRW 96.63M (interest KRW 72.11M, principal KRW 24.51M), balance after 5 years KRW 275.49M, main-book formula cost KRW 91.51M = 15.3% of price
+
+Schedule (4.0%, 30 yrs)   month 1     month 13   last month  total interest
+  Annuity             1,432,246    1,432,246    1,432,246    KRW 215.61M  balance 0
+  Equal principal     1,833,333    1,800,000      836,111    KRW 180.50M  balance 0
+  12-mo grace         1,000,000    1,457,920    1,457,920    KRW 219.36M  balance 0
+  Graduated +4%         860,329      894,742    2,683,065    KRW 279.02M  balance 0

@@ -1,0 +1,37 @@
+venta 1,500M, tenida y habitada 10 años
+  ganancia 700M, gravable 140.00M, deducción 80%,
+  base 25.50M, impuesto 2.821M (básica)
+venta 1,200M (límite exento)
+  ganancia 400M, gravable 0.00M, deducción 0%,
+  base 0.00M, impuesto 0.000M (exenta)
+venta 1,200M más KRW 1
+  ganancia 400M, gravable 0.00M, deducción 80%,
+  base 0.00M, impuesto 0.000M (básica)
+1,500M, tenida 5 años, habitada 0
+  ganancia 700M, gravable 140.00M, deducción 20%,
+  base 109.50M, impuesto 25.174M (básica)
+1,500M, tenida 5 años, habitada 5
+  ganancia 700M, gravable 140.00M, deducción 40%,
+  base 81.50M, impuesto 15.180M (básica)
+900M, zona ajustada, 2 viviendas, 5 años
+  ganancia 300M, gravable 300.00M, deducción 0%,
+  base 297.50M, impuesto 167.871M (básica+20 pp)
+900M, otra zona, 2 viviendas, 5 años
+  ganancia 300M, gravable 300.00M, deducción 10%,
+  base 267.50M, impuesto 89.881M (básica)
+900M, zona ajustada, 3 viviendas, 5 años
+  ganancia 300M, gravable 300.00M, deducción 0%,
+  base 297.50M, impuesto 200.596M (básica+30 pp)
+900M, general, tenida 0.5 años
+  ganancia 300M, gravable 300.00M, deducción 0%,
+  base 297.50M, impuesto 229.075M (menos de 1 año 70%)
+900M, general, tenida 1.5 años
+  ganancia 300M, gravable 300.00M, deducción 0%,
+  base 297.50M, impuesto 196.350M (menos de 2 años 60%)
+
+Venta a 1,500M: impuesto con local, años tenida = años habitada
+   2 años: deducción  0%,  35.953M
+   3 años: deducción 24%,  23.017M
+   5 años: deducción 40%,  15.180M
+   8 años: deducción 64%,   6.518M
+  10 años: deducción 80%,   2.821M

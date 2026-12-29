@@ -1,0 +1,8 @@
+REIT[default] after 10 years $149,300, capital gains tax $4,765, after tax $144,535, IRR 5.58%, per $1 1.72, share of net worth 16.8%
+REIT[VNQ selected] after 10 years $172,022, capital gains tax $8,315, after tax $163,707, IRR 6.90%, per $1 1.95, share of net worth 16.8%
+
+weights [3, 2, 2, 1] Florida 3.61 | Ohio 3.51 | Texas 0.11 | California -7.23
+weights [0, 0, 5, 0] Texas 3.67 | Ohio 2.93 | Florida 2.00 | California -8.60
+weights [0, 0, 0, 5] Florida 6.04 | Ohio 3.76 | Texas -4.09 | California -5.71
+weights [5, 0, 0, 0] Ohio 5.05 | Texas 3.24 | Florida -0.29 | California -8.00
+gross rent yield: Texas 5.93%, Florida 5.58%, Ohio 5.78%, California 3.33%

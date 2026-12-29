@@ -1,0 +1,19 @@
+[Comprar o alquilar] $350,000, inicial 10%, 7.11%, alquiler $1,403, 15 años
+  año  1 compra $  37,202 alq. $  69,217 costo dueño $3,171 alquiler $1,403
+  año  5 compra $ 145,496 alq. $ 177,819 costo dueño $3,396 alquiler $1,579
+  año 10 compra $ 323,767 alq. $ 351,517 costo dueño $3,628 alquiler $1,831
+  año 15 compra $ 565,550 alq. $ 574,679 costo dueño $4,111 alquiler $2,122
+  punto de equilibrio: ninguno en 15 años
+  precio 4.1%/año: alquiler +2/3/4% →  -196,055  -168,287  -138,147
+  precio 6.1%/año: alquiler +2/3/4% →   -36,898    -9,129   +21,010
+  precio 8.1%/año: alquiler +2/3/4% →  +174,781  +202,549  +232,688
+  (experimento) predial sobre la compra: compra-alquiler año 15 +51,883
+[Costo de ser dueño] $400,000, inicial 20%, 7.11%, precios 3%/año, seguro 5%/año
+  #1 California tasa 0.70%  año 1 $2,868/mes  total 10 años $358,776
+  #2 Florida    tasa 0.76%  año 1 $2,889/mes  total 10 años $361,665
+  #3 Ohio       tasa 1.31%  año 1 $3,074/mes  total 10 años $387,069
+  #4 Texas      tasa 1.49%  año 1 $3,133/mes  total 10 años $395,186
+  TX mensual año 1: cap.+int. $2,153 + predial $497 + seguro $150 + mant. $333
+  avalúo market  : predial año 10 $7,782, total 10 años $395,186
+  avalúo capped  : predial año 10 $7,128, total 10 años $392,119
+  avalúo purchase: predial año 10 $5,964, total 10 años $386,455

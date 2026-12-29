@@ -1,0 +1,16 @@
+72 cases (appraisal KRW 800M, market KRW 750M, 2 failed rounds, bid KRW 520M, target 10%)
+  min    largest difference 0
+  acq    largest difference 0
+  tax    largest difference 1.49012e-08
+  profit largest difference 1.49012e-08
+  roe    largest difference 5.32907e-15
+  max    largest difference 0
+mismatches: 0
+
+Sample: type, homes, adjusted area -> engine after-tax profit / capital gains tax
+  court homes=1 adjusted=False: KRW 47.59M / KRW 150.94M
+  court homes=1 adjusted=True : KRW 47.59M / KRW 150.94M
+  court homes=2 adjusted=False: KRW 47.59M / KRW 150.94M
+  court homes=2 adjusted=True : KRW 38.86M / KRW 121.71M
+  court homes=3 adjusted=False: KRW 38.86M / KRW 121.71M
+  court homes=3 adjusted=True : KRW 34.07M / KRW 105.70M

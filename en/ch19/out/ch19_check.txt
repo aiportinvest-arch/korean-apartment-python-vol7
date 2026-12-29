@@ -1,0 +1,20 @@
+1) hand-worked cases, test_kr.js (exit code 0)
+   KR engine tests: 107 passed, 0 failed, 107 total
+   cases by stated basis:
+     statute and other: 68
+     by hand: 19
+     definition or monotonic: 16
+     independent review: 4
+   failed cases: 0
+
+2) independent implementation (exit codes: dump 0, cross 0)
+   KR cross-check JS vs Python: 5100 passed, 0 failed (5100 checks, 300 cases)
+   300 cases, 17 comparisons each
+   result groups compared: acq, brLease, brSale, cgt, jb, loan, pt
+   failed 0 · regenerated cases: identical (fixed seed)
+
+3) inputs the tests do not feed in
+   occurrences of 'delayYears' in test_kr.js: 0
+   occurrences of 'interestAtEnd' in test_kr.js: 0
+   occurrences of 'temporary2' in test_kr.js: 2
+   occurrences of 'spouseAccountYears' in test_kr.js: 1

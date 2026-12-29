@@ -1,0 +1,27 @@
+[Caso del capítulo 3 del libro principal] Seúl KRW 900M, ingreso KRW 80M, 30 años, tasa 4% + recargo de estrés 3 pp
+  LTV 40% -> KRW 360M, tope por precio KRW 600M, máximo por DSR 40% KRW 400.82M
+  límite = KRW 360M (LTV es el menor)
+  préstamo KRW 360M: DSR con estrés 35.9%
+  préstamo KRW 400M: DSR con estrés 39.9%
+  préstamo KRW 450M: DSR con estrés 44.9%
+  cuota mensual de KRW 360M: al 4.0% KRW 1,718,695 / al 7.0% con estrés KRW 2,395,089
+
+| Precio | LTV 40% | Tope por precio | Límite |
+|---:|---:|---:|---:|
+| KRW 900M | KRW 360M | KRW 600M | KRW 360M |
+| KRW 1,500M | KRW 600M | KRW 600M | KRW 600M |
+| KRW 1,501M | KRW 600.4M | KRW 400M | KRW 400M |
+| KRW 2,000M | KRW 800M | KRW 400M | KRW 400M |
+| KRW 2,500M | KRW 1,000M | KRW 400M | KRW 400M |
+| KRW 3,000M | KRW 1,200M | KRW 200M | KRW 200M |
+
+[Valores iniciales de préstamo] precio KRW 800M, préstamo KRW 400M, tasa 4.88%, ingreso KRW 90M, zona restringida de la capital, sin vivienda
+| Caso | Préstamo máximo | Veredicto | Tarjeta LTV | DSR | Límite DSR 40% |
+|---|---:|---|---:|---:|---:|
+| Valores iniciales | KRW 320M | LTV es el menor | KRW 320M | 38.7% (+3.0 pp) | KRW 413.56M |
+| Precio KRW 2,000M | KRW 400M | el tope por precio es el menor | KRW 800M | 38.7% (+3.0 pp) | KRW 413.56M |
+| Ingreso KRW 50M | KRW 229.75M | DSR 40% es el menor | KRW 320M | 69.6% (+3.0 pp) | KRW 229.75M |
+| Una vivienda, sin compromiso | KRW 0 | el tope por precio es el menor | KRW 320M | 38.7% (+3.0 pp) | KRW 413.56M |
+| Deuda previa KRW 40M al año | KRW 0 | DSR 40% es el menor | KRW 320M | 83.1% (+3.0 pp) | KRW 0 |
+| Ni capital ni restringida | KRW 480.62M | DSR 40% es el menor | KRW 560M | 33.3% (+1.5 pp) | KRW 480.62M |
+| Capital, no restringida | KRW 480.62M | DSR 40% es el menor | KRW 560M | 33.3% (+1.5 pp) | KRW 480.62M |

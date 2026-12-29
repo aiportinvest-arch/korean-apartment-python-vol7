@@ -1,0 +1,17 @@
+sold 1,500M, held+lived 10y    gain 700M taxable 140.00M deduct 80% base  25.50M tax   2.821M (basic)
+sold 1,200M (exempt limit)     gain 400M taxable   0.00M deduct  0% base   0.00M tax   0.000M (exempt)
+sold 1,200M plus KRW 1         gain 400M taxable   0.00M deduct 80% base   0.00M tax   0.000M (basic)
+1,500M, held 5y, lived 0y      gain 700M taxable 140.00M deduct 20% base 109.50M tax  25.174M (basic)
+1,500M, held 5y, lived 5y      gain 700M taxable 140.00M deduct 40% base  81.50M tax  15.180M (basic)
+900M, adjusted, 2 homes, 5y    gain 300M taxable 300.00M deduct  0% base 297.50M tax 167.871M (basic+20%p)
+900M, other area, 2 homes, 5y  gain 300M taxable 300.00M deduct 10% base 267.50M tax  89.881M (basic)
+900M, adjusted, 3 homes, 5y    gain 300M taxable 300.00M deduct  0% base 297.50M tax 200.596M (basic+30%p)
+900M, general, held 0.5y       gain 300M taxable 300.00M deduct  0% base 297.50M tax 229.075M (under 1 year 70%)
+900M, general, held 1.5y       gain 300M taxable 300.00M deduct  0% base 297.50M tax 196.350M (under 2 years 60%)
+
+Sale at 1,500M: tax incl. local by years held = years lived
+   2 years: deduction  0%,  35.953M
+   3 years: deduction 24%,  23.017M
+   5 years: deduction 40%,  15.180M
+   8 years: deduction 64%,   6.518M
+  10 years: deduction 80%,   2.821M

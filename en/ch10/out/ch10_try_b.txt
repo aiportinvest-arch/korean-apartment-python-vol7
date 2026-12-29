@@ -1,0 +1,6 @@
+Break-even change in after-project total: +8.88%  (total 130,650M)
+Break-even price after move-in: 1,291.29M (91.29M above the assumed 1,200M)
+Screen defaults break even at 19.39 years in total (base 8, room for delay 11.39 years)
+New-unit price 600M: contribution -85.71M (negative = refund), base net profit 208.71M
+First-row period with delayYears=3: 8 years
+Levy per member 21M; with 1,000 members 21,000M in all (not shown on screen)

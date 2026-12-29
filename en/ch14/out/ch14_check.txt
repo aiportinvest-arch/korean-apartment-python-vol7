@@ -1,0 +1,11 @@
+national sale index 202210-202609: 48 values
+  last 101.180855259961
+Python: after 12 months 5% 95.2948  95% 102.9620
+  screen text 95.3~103.0
+terminal.js: after 12 months 5·25·50·75·95% =
+  [95.2948, 98.1286, 99.782, 101.3147, 102.962]
+difference: 5% 0.00e+00, 95% 0.00e+00 → match
+sp     Python      ['+3.77%', '−0.00%', '0.00%'] 
+       terminal.js ['+3.77%', '−0.00%', '0.00%']
+heatBg Python      ['up 34%', 'up 19%', 'up 4%', 'down 19%', 'down 34%'] 
+       terminal.js ['up 34%', 'up 19%', 'up 4%', 'down 19%', 'down 34%'] → match

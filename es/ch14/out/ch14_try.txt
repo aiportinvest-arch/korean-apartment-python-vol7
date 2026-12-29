@@ -1,0 +1,21 @@
+home: botón EN → home@en
+    lateral ninguna (ancho completo)
+purchase: botón EN → home@en
+    lateral ['Decidir', 'Mercado', 'Invertir', 'Evidencia']
+auction: botón EN → home@en
+    lateral ['Invertir', 'Mercado', 'Decidir', 'Evidencia']
+seoul: botón EN → home@en
+    lateral ['Mercado', 'Decidir', 'Invertir', 'Evidencia']
+limits: botón EN → limits@en
+    lateral ['Evidencia', 'Mercado', 'Decidir', 'Invertir']
+
+negrita: Esta es una calculadora de escenarios que ayuda a decidir.  
+normal: No es asesoría financiera, fiscal,…
+muestra corta: ('Es una herramienta. ', 'No es asesoría.')
+
+sp: +3.77% −0.00% 0.00% +1,234.5 casos
+heatBg(cap .6): ['up 34%', 'up 19%', 'up 4%', 'down 19%', 'down 34%']
+rng(5), primeros tres: [0.689775, 0.772743, 0.219763]
+valor final a 12 meses, 5·25·50·75·95%:
+  [99.16, 101.08, 102.39, 103.67, 105.55]
+banda del 90%: 99.2 a 105.5 (hoy 101.2)

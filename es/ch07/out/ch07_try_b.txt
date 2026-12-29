@@ -1,0 +1,24 @@
+[1] interés total del préstamo intermedio (30 meses, 4.88%): KRW 24.89M
+    faltante, interés mensual: KRW 64.89M / diferido: KRW 40M
+    diferencia: KRW 24.89M -> diferir elimina todo el interés del resultado
+
+[2] faltante en la entrega según la proporción jeonse (interés diferido, precio de mercado = KRW 600M)
+| Proporción | Depósito jeonse | Casilla préstamo | Faltante motor | A mano |
+|---:|---:|---:|---:|---:|
+| 50% | KRW 300M | -KRW 60M | KRW 100M | KRW 100M |
+| 55% | KRW 330M | -KRW 30M | KRW 70M | KRW 70M |
+| 60% | KRW 360M | KRW 0 | KRW 40M | KRW 40M |
+| 65% | KRW 390M | KRW 30M | KRW 10M | KRW 10M |
+| 70% | KRW 420M | KRW 60M | KRW 0 | KRW 0 |
+| 80% | KRW 480M | KRW 120M | KRW 0 | KRW 0 |
+
+[3] efectivo al fin de mes (préstamo para el saldo 0, interés mensual)
+  mes  0: KRW 140M
+  mes  1: KRW 80M
+  mes  4: KRW 79.76M
+  mes  6: KRW 79.27M
+  mes 12: KRW 76.34M
+  mes 18: KRW 71.22M
+  mes 24: KRW 63.9M
+  mes 29: KRW 56.58M
+  mes 30: -KRW 64.89M

@@ -1,0 +1,35 @@
+[casa habitada] compra $600,000, venta $900,000, sin costo de venta (supuesto)
+  conjunta, otro ingreso $150,000:
+    excluido $300,000, gravable $0,
+    imp. ganancia $0, NIIT $0, total $0
+  individual, otro ingreso $100,000:
+    excluido $250,000, gravable $50,000,
+    imp. ganancia $7,500, NIIT $0, total $7,500
+  individual, otro ingreso $180,000:
+    excluido $250,000, gravable $50,000,
+    imp. ganancia $7,500, NIIT $1,140, total $8,640
+  individual, otro ingreso $30,000:
+    excluido $250,000, gravable $50,000,
+    imp. ganancia $4,582, NIIT $0, total $4,582
+  con 6% de costo de venta (conjunta): ganancia $246,000, total $0
+
+[alquiler vendido a los 10 años] precio $600,000, terreno 20%,
+  cierre $9,000, +4.14% anual, costo de venta 6%
+  base del edificio $489,000, depreciación $17,782/año,
+  10 años $177,818, precio de venta $900,175
+  ganancia         $414,983
+  recaptura        $177,818
+  gan. largo plazo $237,165
+  imp. recaptura   $41,448
+  imp. ganancia    $35,575
+  NIIT             $11,969
+  total            $88,992
+  tasa efectiva de recaptura 23.3% (máximo 25%)
+  sin terreno ni cierre: $17,455/año, 10 años $174,545,
+  techo del 25% $43,636
+  otro ingreso       $0: recaptura $28,544,
+         ganancia $35,575, NIIT $6,269, total $70,388
+  otro ingreso $300,000: recaptura $43,419,
+         ganancia $40,639, NIIT $15,769, total $99,827
+  otro ingreso $500,000: recaptura $44,455,
+         ganancia $47,433, NIIT $15,769, total $107,657

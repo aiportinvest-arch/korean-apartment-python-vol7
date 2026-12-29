@@ -1,0 +1,23 @@
+[Capacidad] ingreso $110,000, deudas $600/mes, DTI meta 36%, inicial 10%, predial TX 1.49%
+  presupuesto $2,700/mes  precio máx. $332,420  préstamo a ese precio $299,178
+  tasa 6.11% → precio máximo $360,351 (diferencia +27,932)
+  tasa 6.61% → precio máximo $345,972 (diferencia +13,552)
+  tasa 7.11% → precio máximo $332,420 (diferencia +0)
+  tasa 7.61% → precio máximo $319,648 (diferencia -12,771)
+  tasa 8.11% → precio máximo $307,611 (diferencia -24,809)
+  Control $400,000: vivienda $3,218/mes (PMI $150), vivienda/ingreso 35.1%, deudas/ingreso 41.7%, préstamo $360,000 / límite $832,750
+[Tabla 03 estatal] California: vivienda mediana $734,700, predial 0.697%, ingreso $99,122
+  tasa 7.11%: capital e int. $3,954 + predial $427 = $4,381 (53% del ingreso)
+  tasa 6.24%: capital e int. $3,615 + predial $427 = $4,042 (49% del ingreso)
+[BRRRR] valores de Ohio, predial = ARV x 1.31%
+  préstamo corto $152,000, tenencia $11,532, puesto $54,032,
+  vuelve $23,000, queda $31,032, recuperación 43%, flujo -$318/mes
+  ARV -20%          vuelve -$13,000  queda  $67,032  recup.  -24%  mes  -$17
+  ARV -10%          vuelve   $5,000  queda  $49,032  recup.    9%  mes -$167
+  Reparaciones +40% vuelve  $10,200  queda  $47,736  recup.   18%  mes -$318
+  Refi 70% LTV      vuelve  $11,000  queda  $43,032  recup.   20%  mes -$231
+  Reparaciones +20% vuelve  $16,600  queda  $39,384  recup.   30%  mes -$318
+  6 meses más       vuelve  $23,000  queda  $42,564  recup.   35%  mes -$318
+  3 meses más       vuelve  $23,000  queda  $36,798  recup.   38%  mes -$318
+  Sus datos         vuelve  $23,000  queda  $31,032  recup.   43%  mes -$318
+  Tasa refi +1pp    vuelve  $23,000  queda  $31,032  recup.   43%  mes -$444

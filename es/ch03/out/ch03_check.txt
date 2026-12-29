@@ -1,0 +1,14 @@
+rules_kr.json revisado el 2026-11-11
+| Caso | Máximo del motor | Python | DSR del motor | Límite DSR 40% | Pantalla |
+|---|---:|---:|---:|---:|---|
+| Préstamo, valores iniciales | KRW 320M | KRW 320M | 38.7% | KRW 413.56M | KRW 320M, 38.7% |
+| Precio KRW 2,000M | KRW 400M | KRW 400M | 38.7% | KRW 413.56M | KRW 400M, 38.7% |
+| Ingreso KRW 50M | KRW 229.75M | KRW 229.75M | 69.6% | KRW 229.75M | KRW 229.75M, 69.6% |
+| Una vivienda, sin compromiso | KRW 0 | KRW 0 | 38.7% | KRW 413.56M | KRW 0, 38.7% |
+| Deuda previa KRW 40M al año | KRW 0 | KRW 0 | 83.1% | KRW 0 | KRW 0, 83.1% |
+| Ni capital ni restringida | KRW 480.62M | KRW 480.62M | 33.3% | KRW 480.62M | KRW 480.62M, 33.3% |
+| Compra, valores iniciales (Seúl) | KRW 413.56M | KRW 413.56M | 42.0% | KRW 413.56M | límite KRW 413.56M, 42.0% |
+| Compra, deuda previa KRW 40M | KRW 434.4M | KRW 434.4M | 86.4% | KRW 0 | sin aviso de exceso, 86.4% |
+
+Casos en que motor y Python difieren en más de KRW 2: 0
+Pantalla de compra: cuando el límite por DSR es KRW 0, 'dsrMax || Infinity' deja el límite LTV de KRW 434.4M vigente (la pantalla de préstamo muestra KRW 0).

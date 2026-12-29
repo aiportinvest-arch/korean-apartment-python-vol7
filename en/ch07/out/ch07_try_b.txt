@@ -1,0 +1,24 @@
+[1] total interest on the interim loan (30 months, 4.88%): KRW 24.89M
+    shortfall, monthly interest: KRW 64.89M / deferred: KRW 40M
+    difference: KRW 24.89M -> deferring drops the whole interest total from the result
+
+[2] move-in shortfall by jeonse ratio (deferred interest, market price = KRW 600M)
+| Ratio | Jeonse deposit | Loan box | Engine shortfall | By hand |
+|---:|---:|---:|---:|---:|
+| 50% | KRW 300M | -KRW 60M | KRW 100M | KRW 100M |
+| 55% | KRW 330M | -KRW 30M | KRW 70M | KRW 70M |
+| 60% | KRW 360M | KRW 0 | KRW 40M | KRW 40M |
+| 65% | KRW 390M | KRW 30M | KRW 10M | KRW 10M |
+| 70% | KRW 420M | KRW 60M | KRW 0 | KRW 0 |
+| 80% | KRW 480M | KRW 120M | KRW 0 | KRW 0 |
+
+[3] month-end cash (balance loan 0, monthly interest)
+  month  0: KRW 140M
+  month  1: KRW 80M
+  month  4: KRW 79.76M
+  month  6: KRW 79.27M
+  month 12: KRW 76.34M
+  month 18: KRW 71.22M
+  month 24: KRW 63.9M
+  month 29: KRW 56.58M
+  month 30: -KRW 64.89M

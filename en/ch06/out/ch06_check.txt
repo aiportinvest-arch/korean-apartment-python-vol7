@@ -1,0 +1,25 @@
+500M / jeonse 400M, 2y, price +0%, jeonse +0%, loan 0M, 2 homes:
+  cashIn 107.70M, flow sum -11.32M, tax 0.00M, IRR -5.38%,
+  leverageOnGap 21.5% -> 24 values, max difference 0.000000
+500M / jeonse 400M, 2y, price +4.88%, jeonse +0%, loan 0M, 2 homes:
+  cashIn 107.70M, flow sum 33.23M, tax 5.18M, IRR +14.35%,
+  leverageOnGap 21.5% -> 24 values, max difference 0.000000
+500M / jeonse 400M, 2y, price -10.56%, jeonse +0%, loan 0M, 2 homes:
+  cashIn 107.70M, flow sum -110.80M, tax 0.00M, IRR —,
+  leverageOnGap 21.5% -> 24 values, max difference 0.000000
+500M / jeonse 400M, 4y, price +0%, jeonse -5%, loan 0M, 2 homes:
+  cashIn 107.70M, flow sum 61.47M, tax 0.00M, IRR +11.86%,
+  leverageOnGap 21.5% -> 26 values, max difference 0.000000
+500M / jeonse 400M, 4y, price +5%, jeonse +5%, loan 0M, 2 homes, designated:
+  cashIn 144.20M, flow sum -51.66M, tax 23.21M, IRR -10.39%,
+  leverageOnGap 28.8% -> 26 values, max difference 0.000000
+500M / jeonse 400M, 1y, price +20%, jeonse +0%, loan 0M, 2 homes:
+  cashIn 107.70M, flow sum 29.68M, tax 59.27M, IRR +27.56%,
+  leverageOnGap 21.5% -> 23 values, max difference 0.000000
+1600M / jeonse 1000M, 4y, price +3%, jeonse +0%, loan 200M, 3 homes, designated:
+  cashIn 613.72M, flow sum -81.70M, tax 0.00M, IRR -3.39%,
+  leverageOnGap 38.4% -> 26 values, max difference 0.000000
+478M / jeonse 320M, 4y, price +0%, jeonse +0%, loan 0M, 2 homes:
+  cashIn 168.36M, flow sum -15.13M, tax 0.00M, IRR -2.31%,
+  leverageOnGap 35.2% -> 26 values, max difference 0.000000
+max difference 0.000000 -> match

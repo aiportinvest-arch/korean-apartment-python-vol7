@@ -1,0 +1,31 @@
+[home sale] bought $600,000, sold $900,000, no selling cost (assumed)
+  mfj    other income $150,000: excluded $300,000, taxable $0,
+         gains tax $0, NIIT $0, total $0
+  single other income $100,000: excluded $250,000, taxable $50,000,
+         gains tax $7,500, NIIT $0, total $7,500
+  single other income $180,000: excluded $250,000, taxable $50,000,
+         gains tax $7,500, NIIT $1,140, total $8,640
+  single other income  $30,000: excluded $250,000, taxable $50,000,
+         gains tax $4,582, NIIT $0, total $4,582
+  with 6% selling cost (joint): gain $246,000, total $0
+
+[rental sold after 10 years] price $600,000, land 20%,
+  closing costs $9,000, +4.14%/yr, selling cost 6%
+  building basis $489,000, depreciation $17,782/yr,
+  10 years $177,818, sale price $900,175
+  gain       $414,983
+  recapture  $177,818
+  ltcg       $237,165
+  recap_tax  $41,448
+  ltcg_tax   $35,575
+  niit       $11,969
+  total      $88,992
+  effective rate on recapture 23.3% (cap 25%)
+  land removed, no closing costs: $17,455/yr, 10 years $174,545,
+  25% ceiling $43,636
+  other income       $0: recapture $28,544,
+         gains $35,575, NIIT $6,269, total $70,388
+  other income $300,000: recapture $43,419,
+         gains $40,639, NIIT $15,769, total $99,827
+  other income $500,000: recapture $44,455,
+         gains $47,433, NIIT $15,769, total $107,657

@@ -1,0 +1,24 @@
+[1] Legal conversion-rate cap = min(10%, policy rate 3.00% + 2%p) = 5.0%
+    jeonse 300M -> 50M deposit + rent, rate 4.00%: KRW 833,333 a month
+    jeonse 300M -> 50M deposit + rent, rate 5.00%: KRW 1,041,667 a month
+    jeonse 300M -> 50M deposit + rent, rate 6.00%: KRW 1,250,000 a month
+    50M deposit + 0.9M rent -> jeonse at 5.0% KRW 266M, implied rate 4.32%
+[2] jeonse 300M (loan 200M at 4.0%) vs 50M deposit + 0.9M rent, savings 2.5%
+    loan ratio 66.666...% (exactly 200M):
+      jeonse 875,000, rent 1,004,167, gap 129,167 won a month (1,550,000 a year)
+    loan ratio 66.67% (screen input):
+      jeonse 875,012, rent 1,004,167, gap 129,154 won a month (1,549,850 a year)
+[3] deposit 300M, senior debt 80M
+    price KRW 400M: jeonse ratio 75.0%, (senior+deposit)/price 95.0% -> danger, drop 5.0%
+    price KRW 360M: jeonse ratio 83.3%, (senior+deposit)/price 105.6% -> danger, drop 0.0%
+    price 400M, senior 0: 75.0% -> relatively safe
+    price 400M, senior KRW 20M: 80.0% -> caution
+    price 400M, senior KRW 60M: 90.0% -> danger
+[4] landlord: price 500M, deposit 50M, rent 1.0M, deposit return 2.5%
+    vacancy 0 mo: income KRW 13.25M, invested KRW 450M, yield 2.94% (on price 2.65%)
+    vacancy 1 mo: income KRW 12.25M, invested KRW 450M, yield 2.72% (on price 2.45%)
+    400M home, jeonse 300M only: income KRW 7.50M, invested KRW 100M, yield 7.50%
+[brokerage fee cap, lease]
+    jeonse 300M: base KRW 300M, cap KRW 0.90M (with VAT KRW 0.990M)
+    50M + 0.9M rent: base KRW 140M, cap KRW 0.42M (with VAT KRW 0.462M)
+    10M + 0.5M rent: base KRW 60M, cap KRW 0.24M (with VAT KRW 0.264M)

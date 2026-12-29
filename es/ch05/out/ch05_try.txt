@@ -1,0 +1,24 @@
+[1] Tope legal de la tasa de conversión = min(10%, tasa oficial 3.00% + 2 pp) = 5.0%
+    jeonse 300M -> depósito 50M + renta, tasa 4.00%: KRW 833,333 al mes
+    jeonse 300M -> depósito 50M + renta, tasa 5.00%: KRW 1,041,667 al mes
+    jeonse 300M -> depósito 50M + renta, tasa 6.00%: KRW 1,250,000 al mes
+    depósito 50M + renta 0.9M -> jeonse al 5.0% KRW 266M, tasa implícita 4.32%
+[2] jeonse 300M (préstamo 200M al 4.0%) vs depósito 50M + renta 0.9M, ahorro 2.5%
+    préstamo 66.666...% (200M exactos):
+      jeonse 875,000, renta 1,004,167, diferencia 129,167 wones al mes (1,550,000 al año)
+    préstamo 66.67% (dato en pantalla):
+      jeonse 875,012, renta 1,004,167, diferencia 129,154 wones al mes (1,549,850 al año)
+[3] depósito 300M, deuda previa 80M
+    precio KRW 400M: ratio jeonse 75.0%, (deuda+depósito)/precio 95.0% -> peligro, caída 5.0%
+    precio KRW 360M: ratio jeonse 83.3%, (deuda+depósito)/precio 105.6% -> peligro, caída 0.0%
+    precio 400M, deuda previa 0: 75.0% -> relativamente seguro
+    precio 400M, deuda previa KRW 20M: 80.0% -> precaución
+    precio 400M, deuda previa KRW 60M: 90.0% -> peligro
+[4] arrendador: precio 500M, depósito 50M, renta 1.0M, rend. del depósito 2.5%
+    vacancia 0 m: ingreso KRW 13.25M, invertido KRW 450M, rend. 2.94% (sobre precio 2.65%)
+    vacancia 1 m: ingreso KRW 12.25M, invertido KRW 450M, rend. 2.72% (sobre precio 2.45%)
+    casa 400M, solo jeonse 300M: ingreso KRW 7.50M, invertido KRW 100M, rend. 7.50%
+[tope de comisión del corredor, arriendo]
+    jeonse 300M: base KRW 300M, tope KRW 0.90M (con IVA KRW 0.990M)
+    50M + renta 0.9M: base KRW 140M, tope KRW 0.42M (con IVA KRW 0.462M)
+    10M + renta 0.5M: base KRW 60M, tope KRW 0.24M (con IVA KRW 0.264M)

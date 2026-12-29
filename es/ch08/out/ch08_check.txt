@@ -1,0 +1,16 @@
+72 casos (avalúo KRW 800M, mercado KRW 750M, 2 rondas desiertas, oferta KRW 520M, meta 10%)
+  min    mayor diferencia 0
+  acq    mayor diferencia 0
+  tax    mayor diferencia 1.49012e-08
+  profit mayor diferencia 1.49012e-08
+  roe    mayor diferencia 5.32907e-15
+  max    mayor diferencia 0
+discrepancias: 0
+
+Muestra: tipo, viviendas, zona de ajuste -> ganancia del motor después de impuestos / impuesto sobre la ganancia
+  court viviendas=1 ajuste=False: KRW 47.59M / KRW 150.94M
+  court viviendas=1 ajuste=True : KRW 47.59M / KRW 150.94M
+  court viviendas=2 ajuste=False: KRW 47.59M / KRW 150.94M
+  court viviendas=2 ajuste=True : KRW 38.86M / KRW 121.71M
+  court viviendas=3 ajuste=False: KRW 38.86M / KRW 121.71M
+  court viviendas=3 ajuste=True : KRW 34.07M / KRW 105.70M

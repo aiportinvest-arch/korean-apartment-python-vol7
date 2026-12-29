@@ -1,0 +1,20 @@
+1) casos hechos a mano, test_kr.js (código de salida 0)
+   KR engine tests: 107 passed, 0 failed, 107 total
+   casos según la base declarada:
+     ley y otros: 68
+     cálculo a mano: 19
+     definición o monotonía: 16
+     revisión independiente: 4
+   casos fallidos: 0
+
+2) implementación independiente (códigos: dump 0, cross 0)
+   KR cross-check JS vs Python: 5100 passed, 0 failed (5100 checks, 300 cases)
+   300 casos, 17 comparaciones cada uno
+   grupos comparados: acq, brLease, brSale, cgt, jb, loan, pt
+   fallos 0 · casos regenerados: idénticos (semilla fija)
+
+3) datos que las pruebas no introducen
+   apariciones de 'delayYears' en test_kr.js: 0
+   apariciones de 'interestAtEnd' en test_kr.js: 0
+   apariciones de 'temporary2' en test_kr.js: 2
+   apariciones de 'spouseAccountYears' en test_kr.js: 1

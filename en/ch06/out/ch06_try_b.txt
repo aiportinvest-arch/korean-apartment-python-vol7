@@ -1,0 +1,26 @@
+500M, jeonse 400M, 2 years, 0%/yr (money in KRW): cashIn 107.70M, IRR -5.38%
+  flows in units of KRW 10,000: [-10770, -71, 9709]
+
+2-year price change as an annual rate (engine: VAT on brokerage, gains tax)
+  +10% (+4.88%/yr): sum   33.24M, tax 5.18M, on cash  +30.9%, IRR +14.35%
+   +0% (+0.00%/yr): sum  -11.32M, tax 0.00M, on cash  -10.5%, IRR -5.38%
+  -10% (-5.13%/yr): sum  -61.05M, tax 0.00M, on cash  -56.7%, IRR -34.02%
+  -20% (-10.56%/yr): sum -110.78M, tax 0.00M, on cash -102.9%, IRR —
+
+Screen grid (sum of flows): price change a year x held 2, 2, 4 years
+  -10%       -105.81M        -105.81M        -183.41M
+   -5%        -59.81M         -59.81M        -104.80M
+   +0%        -11.32M         -11.32M         -12.73M
+   +3%         17.02M          17.02M          43.02M
+   +5%         34.28M          34.28M          76.77M
+  +10%         73.62M          73.62M         154.41M
+
+Annual deposit change at renewal (price change 0%)
+  2y -5%: deposit due 361.00M, net proceeds 136.80M, IRR +12.08%
+  2y +0%: deposit due 400.00M, net proceeds 97.80M, IRR -5.38%
+  4y -5%: deposit due 325.80M, net proceeds 172.00M, IRR +11.86%
+  4y +0%: deposit due 400.00M, net proceeds 97.80M, IRR -3.06%
+  4y +5%: deposit due 486.20M, net proceeds 11.60M, IRR -44.58%
+Designated, 2 homes, 2y, +0%/yr: cashIn 144.20M, gains tax 0.00M, IRR -18.19%
+Designated, 2 homes, 2y, +5%/yr: cashIn 144.20M, gains tax 1.30M, IRR +0.64%
+Designated, 3 homes, 2y, +5%/yr: cashIn 164.20M, gains tax 0.00M, IRR -5.25%

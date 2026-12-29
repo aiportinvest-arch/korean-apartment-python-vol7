@@ -1,0 +1,23 @@
+[Affordability] income $110,000, debts $600/mo, target DTI 36%, 10% down, TX tax 1.49%
+  housing budget $2,700/mo  max price $332,420  loan at that price $299,178
+  rate 6.11% → max price $360,351 (difference +27,932)
+  rate 6.61% → max price $345,972 (difference +13,552)
+  rate 7.11% → max price $332,420 (difference +0)
+  rate 7.61% → max price $319,648 (difference -12,771)
+  rate 8.11% → max price $307,611 (difference -24,809)
+  $400,000 check: housing $3,218/mo (PMI $150), housing/income 35.1%, all debts/income 41.7%, loan $360,000 / limit $832,750
+[State page table 03] California median home $734,700, tax 0.697%, median income $99,122
+  rate 7.11%: P&I $3,954 + property tax $427 = $4,381 (53% of income)
+  rate 6.24%: P&I $3,615 + property tax $427 = $4,042 (49% of income)
+[BRRRR] Ohio defaults, property tax = ARV x 1.31%
+  short loan $152,000, holding $11,532, cash in $54,032,
+  cash back $23,000, cash left $31,032, recovery 43%, cash flow -$318/mo
+  ARV -20%       back -$13,000  left  $67,032  recovery  -24%  mo  -$17
+  ARV -10%       back   $5,000  left  $49,032  recovery    9%  mo -$167
+  Repairs +40%   back  $10,200  left  $47,736  recovery   18%  mo -$318
+  Refi 70% LTV   back  $11,000  left  $43,032  recovery   20%  mo -$231
+  Repairs +20%   back  $16,600  left  $39,384  recovery   30%  mo -$318
+  6 more months  back  $23,000  left  $42,564  recovery   35%  mo -$318
+  3 more months  back  $23,000  left  $36,798  recovery   38%  mo -$318
+  Your inputs    back  $23,000  left  $31,032  recovery   43%  mo -$318
+  Refi rate +1pp back  $23,000  left  $31,032  recovery   43%  mo -$444

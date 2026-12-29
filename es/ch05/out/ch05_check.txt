@@ -1,0 +1,47 @@
+Tasa implícita si los dos depósitos son iguales: Python None, motor None
+ tope (tasa oficial 1.5%)                 py           3.5000 js           3.5000 d 0.000000
+ tope (tasa oficial 3.0%)                 py           5.0000 js           5.0000 d 0.000000
+ tope (tasa oficial 9.0%)                 py          10.0000 js          10.0000 d 0.000000
+ jeonse a renta (won/mes)                 py   1,041,666.6667 js   1,041,666.6667 d 0.000000
+ renta a jeonse (won)                     py 266,000,000.0000 js 266,000,000.0000 d 0.000000
+ tasa implícita (%)                       py           4.3200 js           4.3200 d 0.000000
+ inquilino 300M, prést. 66.67%: jeonse/mes py     875,012.5000 js     875,012.5000 d 0.000000
+ inquilino 300M, prést. 66.67%: renta/mes py   1,004,166.6667 js   1,004,166.6667 d 0.000000
+ inquilino 300M, prést. 66.67%: dif.      py     129,154.1667 js     129,154.1667 d 0.000000
+ inquilino 300M, prést. 0%: jeonse/mes    py     625,000.0000 js     625,000.0000 d 0.000000
+ inquilino 300M, prést. 0%: renta/mes     py   1,004,166.6667 js   1,004,166.6667 d 0.000000
+ inquilino 300M, prést. 0%: dif.          py     379,166.6667 js     379,166.6667 d 0.000000
+ inquilino 558M, prést. 70%: jeonse/mes   py   1,720,500.0000 js   1,720,500.0000 d 0.000000
+ inquilino 558M, prést. 70%: renta/mes    py   1,425,000.0000 js   1,425,000.0000 d 0.000000
+ inquilino 558M, prést. 70%: dif.         py    -295,500.0000 js    -295,500.0000 d 0.000000
+ seguridad, precio 400M: ratio jeonse     py          75.0000 js          75.0000 d 0.000000
+ seguridad, precio 400M: ratio riesgo     py          95.0000 js          95.0000 d 0.000000
+ seguridad, precio 360M: ratio jeonse     py          83.3333 js          83.3333 d 0.000000
+ seguridad, precio 360M: ratio riesgo     py         105.5556 js         105.5556 d 0.000000
+ seguridad, precio 1086M: ratio jeonse    py          51.3812 js          51.3812 d 0.000000
+ seguridad, precio 1086M: ratio riesgo    py          51.3812 js          51.3812 d 0.000000
+ arr. 500M, dep 50M, vac 0: ingreso       py  13,250,000.0000 js  13,250,000.0000 d 0.000000
+ arr. 500M, dep 50M, vac 0: invertido     py 450,000,000.0000 js 450,000,000.0000 d 0.000000
+ arr. 500M, dep 50M, vac 0: rend.         py           2.9444 js           2.9444 d 0.000000
+ arr. 500M, dep 50M, vac 1: ingreso       py  12,250,000.0000 js  12,250,000.0000 d 0.000000
+ arr. 500M, dep 50M, vac 1: invertido     py 450,000,000.0000 js 450,000,000.0000 d 0.000000
+ arr. 500M, dep 50M, vac 1: rend.         py           2.7222 js           2.7222 d 0.000000
+ arr. 400M, dep 300M, vac 0: ingreso      py   7,500,000.0000 js   7,500,000.0000 d 0.000000
+ arr. 400M, dep 300M, vac 0: invertido    py 100,000,000.0000 js 100,000,000.0000 d 0.000000
+ arr. 400M, dep 300M, vac 0: rend.        py           7.5000 js           7.5000 d 0.000000
+ arr. 1086M, dep 100M, vac 0: ingreso     py  21,000,000.0000 js  21,000,000.0000 d 0.000000
+ arr. 1086M, dep 100M, vac 0: invertido   py 986,000,000.0000 js 986,000,000.0000 d 0.000000
+ arr. 1086M, dep 100M, vac 0: rend.       py           2.1298 js           2.1298 d 0.000000
+ corredor 300M+0M: base                   py 300,000,000.0000 js 300,000,000.0000 d 0.000000
+ corredor 300M+0M: tope                   py     900,000.0000 js     900,000.0000 d 0.000000
+ corredor 300M+0M: con IVA                py     990,000.0000 js     990,000.0000 d 0.000000
+ corredor 50M+0.9M: base                  py 140,000,000.0000 js 140,000,000.0000 d 0.000000
+ corredor 50M+0.9M: tope                  py     420,000.0000 js     420,000.0000 d 0.000000
+ corredor 50M+0.9M: con IVA               py     462,000.0000 js     462,000.0000 d 0.000000
+ corredor 10M+0.5M: base                  py  60,000,000.0000 js  60,000,000.0000 d 0.000000
+ corredor 10M+0.5M: tope                  py     240,000.0000 js     240,000.0000 d 0.000000
+ corredor 10M+0.5M: con IVA               py     264,000.0000 js     264,000.0000 d 0.000000
+ corredor 558M+0M: base                   py 558,000,000.0000 js 558,000,000.0000 d 0.000000
+ corredor 558M+0M: tope                   py   1,674,000.0000 js   1,674,000.0000 d 0.000000
+ corredor 558M+0M: con IVA                py   1,841,400.0000 js   1,841,400.0000 d 0.000000
+45 valores, diferencia máxima 0.000000 -> coincide

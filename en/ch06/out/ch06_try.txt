@@ -1,0 +1,22 @@
+Price 500M, jeonse 400M, no loan, 2 homes, not designated (KRW)
+acquisition tax 5.00M + education 0.50M + rural 0.00M, broker 2.00M (with VAT 2.20M)
+holding tax (official 350M), won a year:
+  property 345,000 + urban 294,000 + education 69,000 = 708,000
+own cash (hand formula, no VAT) 107.50M, with VAT 107.70M
+
+price/2y  sale price  sale broker  net (hand)   on own cash
+   +10%       550.00M    2.20M         38.88M     +36.2%
+    +0%       500.00M    2.00M        -10.92M     -10.2%
+   -10%       450.00M    1.80M        -60.72M     -56.5%
+   -20%       400.00M    1.60M       -110.52M    -102.8%
+
+gapRisk: jeonse ratio 80.0%, price drop to the deposit 20.0%
+  jeonse -0%: repay 0.00M, jeonse -10%: repay 40.00M, jeonse -20%: repay 80.00M
+gapWorstCase (not designated):
+  sale -10% jeonse -10%: value 450.00M, repay 40.00M, equity 50.00M, cashIn 105.50M
+  sale -20% jeonse -10%: value 400.00M, repay 40.00M, equity 0.00M, cashIn 105.50M
+  sale -20% jeonse -20%: value 400.00M, repay 80.00M, equity 0.00M, cashIn 105.50M
+gapWorstCase (designated area):
+  sale -10% jeonse -10%: value 450.00M, repay 40.00M, equity 50.00M, cashIn 142.00M
+  sale -20% jeonse -10%: value 400.00M, repay 40.00M, equity 0.00M, cashIn 142.00M
+  sale -20% jeonse -20%: value 400.00M, repay 80.00M, equity 0.00M, cashIn 142.00M

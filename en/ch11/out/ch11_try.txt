@@ -1,0 +1,11 @@
+[buying] 800M, 84 m2, 1 home: rate 2.3333%, acquisition 18.6664M, education 1.8666M, rural 0.0000M, total 20.5330M
+  brokerage 3.2000M (with VAT 3.5200M), stamp tax 0.1500M
+  buying costs: without VAT 23.8830M / with VAT 24.2030M
+[loan] LTV 40% 320M, 4%, 30 years: monthly 1.5277M, yearly 18.3327M, minimum income at DSR 40% 45.8319M
+  own cash = 800M - 320M + buying costs (with VAT) = 504.20M
+[holding] official 600M, 1 home: fair ratio 44%, base 264M, property tax 0.3480M + city 0.3696M + education 0.0696M = 0.7872M
+  comprehensive: base 0M, gross 0.0000M, property tax credit 0.0000M, tax 0.0000M, rural 0.0000M
+[holding] official 1500M, 1 home: fair ratio 45%, base 675M, property tax 2.0700M + city 0.9450M + education 0.4140M = 3.4290M
+  comprehensive: base 180M, gross 0.9000M, property tax credit 0.4140M, tax 0.4860M, rural 0.0972M
+[heavier rate] adjusted area, 2 homes, 800M: rate 8.0%, acquisition 64.0000M, education 3.2000M, total 67.2000M
+[over 85 m2] 1,000M, 120 m2: acquisition 30.0000M, education 3.0000M, rural 2.0000M, total 35.0000M

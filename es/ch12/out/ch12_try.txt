@@ -1,0 +1,24 @@
+[enganche 20%] préstamo $480,000, jumbo no
+  cuota P&I $3,034, interés año 1 $31,042, capital $5,365
+  interés total $612,214,
+  interés a 10 años $290,997, saldo a 10 años $406,925
+[enganche 5%] préstamo $570,000, jumbo no
+  cuota P&I $3,603, interés año 1 $36,862, capital $6,371
+  interés total $727,004,
+  interés a 10 años $345,558, saldo a 10 años $483,224
+  PMI (0.5% anual) $238/mes, a solicitud mes 124,
+  automático mes 135, mitad del plazo mes 180
+
+[detallada o estándar] enganche 20%, predial 1.2%, tasa marginal 22%
+  interés real del año 1:
+    detallada $38,242, sobre la estándar $6,042, ahorro $1,329
+  interés del mes 1 x 12:
+    detallada $38,400, sobre la estándar $6,200, ahorro $1,364
+  año 1: interés $31,042 -> ahorro $1,329
+  año 5: interés $29,454 -> ahorro $980
+  año 10: interés $26,792 -> ahorro $394
+  declaración individual (estándar $16,100): $4,871
+  más $15,000 de impuesto estatal: $4,629 (actúa el tope SALT $40,400)
+  tope SALT con MAGI $400,000: $40,400
+  tope SALT con MAGI $560,000: $23,900
+  tope SALT con MAGI $700,000: $10,000

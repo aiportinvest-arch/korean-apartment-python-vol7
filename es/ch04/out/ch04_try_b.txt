@@ -1,0 +1,12 @@
+Supuestos: precio 600M, préstamo 300M al 4.0% a 30 años (cuota fija), 5 años, precio 0%/año, depósito 2.5%, mudanza y arreglos 3M
+Costos de compra KRW 12.39M = adquisición+educación KRW 6.60M + corredor (con IVA) KRW 2.64M + timbre KRW 0.15M + mudanza y arreglos KRW 3.00M
+Dinero propio KRW 312.39M, primera cuota KRW 1,432,246, impuesto de tenencia año 1 KRW 486,240
+  Cambio de precio       KRW 0.00M
+  Costos de compra       −KRW 12.39M
+  Interés del préstamo   −KRW 57.28M
+  Impuesto de tenencia   −KRW 2.43M
+  Comisión de venta      −KRW 2.64M
+  Ganancia de capital    KRW 0.00M
+  suma −KRW 74.74M, netGain −KRW 74.74M, diferencia KRW 0.000000
+Rendimiento anualizado -4.58%, frente al depósito -7.08 pp
+Alza anual que iguala un depósito al 2.5% (breakevenGrowth) 3.78%, en 5 años 20.4%

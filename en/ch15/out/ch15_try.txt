@@ -1,0 +1,11 @@
+Seoul>Gangnam-gu              -> province Seoul, unsold key Seoul>total
+JeonnamGwangju>Gwangju>Buk-gu -> province Gwangju, unsold key JeonnamGwangju>total
+JeonnamGwangju>Suncheon-si    -> province Jeonnam, unsold key JeonnamGwangju>total
+Gyeonggi>Suwon-si>Yeongtong-gu -> province Gyeonggi, unsold key Gyeonggi>total
+
+Rise/fall scale (largest absolute value 11.72): {'Seoul': '#b3510f', 'Gyeonggi': '#eba56c', 'Sejong': '#dbe6f3', 'Jeju': '#dbe6f3', 'Gwangju': '#dbe6f3'}
+Sequential scale (quintiles): {'Gangnam': '#7e3f24', 'Seocho': '#a2583a', 'Mapo': '#d39a72', 'Gangseo': '#e6c3a2', 'Nowon': '#f3e6d8', 'Dobong': '#f3e6d8'}
+Label color: {'#f3e6d8': '#1b120c', '#a2583a': '#ffffff', '#7e3f24': '#ffffff', '#3f6fae': '#ffffff'}
+Grid: [('Seoul', 1, 1), ('Gwacheon', 1, 2), ('Hanam', 3, 1), ('Guri', 2, 0), ('Gwangmyeong', 0, 2), ('Sujeong', 2, 2)]
+Correlation of monthly changes: 0.928 | of index levels: 0.998
+Paid KRW 500M, index 104.0 at purchase -> 98.9 now: about KRW 475.48M (-4.9%)

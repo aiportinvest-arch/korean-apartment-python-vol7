@@ -1,0 +1,11 @@
+match  screen defaults      ratio 120.00%  contribution 200.00M  net 410.00/302.00/194.00M  max gap 0.00e+00
+match  example case         ratio 114.29%  contribution 214.29M  net -91.29/-187.29/-283.29M  max gap 0.00e+00
+match  project cost 50,000M ratio 100.00%  contribution 300.00M  net -177.00/-273.00/-369.00M  max gap 0.00e+00
+match  price 600M (refund)  ratio 114.29%  contribution -85.71M  net 208.71/112.71/16.71M  max gap 0.00e+00
+match  delayYears=3         ratio 114.29%  contribution 214.29M  net -91.29/-187.29/-283.29M  max gap 0.00e+00
+match  1,000 members        ratio 114.29%  contribution 214.29M  net -91.29/-187.29/-283.29M  max gap 0.00e+00
+match  after-asset -20%     ratio 80.00%  contribution 420.00M  net -297.00/-393.00/-489.00M  max gap 0.00e+00
+match  after-asset -10%     ratio 97.14%  contribution 317.14M  net -194.14/-290.14/-386.14M  max gap 0.00e+00
+match  after-asset +10%     ratio 131.43%  contribution 111.43M  net 11.57/-84.43/-180.43M  max gap 0.00e+00
+match  after-asset +20%     ratio 148.57%  contribution 8.57M  net 114.43/18.43/-77.57M  max gap 0.00e+00
+10 cases, 70 items: 0 mismatched cases

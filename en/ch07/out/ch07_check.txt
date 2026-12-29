@@ -1,0 +1,12 @@
+Points (no home, dependents, account, spouse) -> engine / Python
+  (8, 3, 10, 0): (18, 20, 12, 50) / (18, 20, 12, 50) match
+  (7, 2, 9, 0): (16, 15, 11, 42) / (16, 15, 11, 42) match
+  (7, 2, 9, 4): (16, 15, 14, 45) / (16, 15, 14, 45) match
+  (0.5, 0, 0.4, 0): (2, 5, 1, 8) / (2, 5, 1, 8) match
+  (15.5, 7, 20, 10): (32, 35, 17, 84) / (32, 35, 17, 84) match
+  (3.9, 1, 1.5, 2.5): (8, 10, 5, 23) / (8, 10, 5.0, 23.0) match
+Cash curve -> engine (shortfall, first short month) / Python
+  price KRW 900M, balance loan KRW 300M: (164,493,600, 4) / (164,493,600, 4) match
+  price KRW 600M, balance loan KRW 0M: (40,000,000, 30) / (40,000,000, 30) match
+  price KRW 600M, balance loan KRW -30M: (94,888,000, 30) / (94,888,000, 30) match
+mismatches: 0

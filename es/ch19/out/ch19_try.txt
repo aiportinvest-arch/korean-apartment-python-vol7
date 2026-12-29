@@ -1,0 +1,27 @@
+estado de las 57 reglas
+  confirmado oficialmente               53 (93%)
+  estructura confirmada, cifra derivada  2 (4%)
+  revisar (confirmado en parte)          1 (2%)
+  revisar (sin confirmar)                1 (2%)
+tabla de reglas de la pantalla de datos: 31 filas
+  confirmed 29, struct 1, unsure 0, unknown 1
+  reglas sin confirmar que faltan en la tabla:
+  acqEduRatio (struct), tempTwoHomeDeadlineYears (unsure)
+  un estado, dos textos:
+    struct: bajo las pantallas 'estructura confirmada, cifra derivada'
+            pantalla de datos 'revisar (derivado con fórmula)'
+
+franja de fechas: valor de construcción -> valor mostrado al abrir
+  sin archivo de estado (copia del sitio)
+    franja  : R-ONE 202609 · ECOS 202611 · SubHome 2026-11-06
+    servidor: R-ONE 202609 · ECOS 202611 · SubHome 2026-11-06
+  actualización 1: las tres bien
+    franja  : R-ONE 202610 · ECOS 202612 · SubHome 2026-11-20
+    servidor: R-ONE 202610 · ECOS 202612 · SubHome 2026-11-20
+  actualización 2: ECOS falla, SubHome retrocede
+    franja  : R-ONE 202610 · ECOS 202611 · SubHome 2026-11-06
+    servidor: R-ONE 202610 · ECOS 202612 · SubHome 2026-11-20
+  estado tras la actualización 2:
+    R-ONE: 202610
+    ECOS: sin asof
+    SubHome: asof retrocede 2026-11-20 -> 2026-11-13

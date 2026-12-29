@@ -1,0 +1,11 @@
+| Region | 1y (node) | 1y (Python) | Screen | 3y avg (node) | Price default (KRW 10k) | Jeonse default (KRW 10k) | Zone flag | Conversion (month) |
+|---|---:|---:|---:|---:|---:|---:|---|---:|
+| Nationwide | +3.7743% | +3.7743% | +3.77% | +1.36% | 32,900 | 22,789 | False | 5.43%(202608) |
+| Seoul | +11.7210% | +11.7210% | +11.72% | +7.44% | 108,600 | 55,757 | True | 5.33%(202608) |
+| Gyeonggi | +6.6639% | +6.6639% | +6.66% | +2.54% | 47,800 | 31,969 | False | 5.44%(202608) |
+| Busan | +0.4973% | +0.4973% | +0.50% | -1.44% | 28,250 | 19,778 | False | 5.22%(202608) |
+
+1-year change for the 17 provinces: 0 places where node and Python differ (including the 4 above)
+unsoldNational: 65,941 units (202609, 16 province total rows) / screen KPI 65,941
+Adding unsoldOf for the 17 provinces as is gives 69,395 (Gwangju and Jeonnam receive the same shared total row)
+Site functions run for 4 regions and 17 provinces, 26 lines of bodies cut out

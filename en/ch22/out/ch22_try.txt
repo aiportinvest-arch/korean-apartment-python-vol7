@@ -1,0 +1,16 @@
+[costs in cash] monthly $2,360 -> $2,153, saving $207.12/mo, break-even 29 mo, new loan $320,000
+   interest left $444,568 -> $454,958, 5-yr net saving (screen formula) $6,427, balance gap after 5 yrs $2,970, net of gap $3,457
+   total outlay difference to payoff $16,390
+[costs added to loan] monthly $2,360 -> $2,193, saving $166.75/mo, break-even 36 mo, new loan $326,000
+   interest left $444,568 -> $463,488, 5-yr net saving (screen formula) $10,005, balance gap after 5 yrs $8,624, net of gap $1,381
+   total outlay difference to payoff $24,920
+[keep remaining term] monthly $2,360 -> $2,224, saving $135.77/mo, break-even 45 mo, new loan $320,000
+   interest left $444,568 -> $400,578, 5-yr net saving (screen formula) $2,146, balance gap after 5 yrs -$2,153, net of gap $4,299
+   total outlay difference to payoff -$37,990
+
+Rental: GSR $30,000, EGI $28,500, operating costs $11,880, NOI $16,620
+  debt service $18,879, pre-tax cash flow -$2,259 (monthly -$188)
+  cap 5.54%, cash-on-cash -2.69%, DSCR 0.88, break-even occupancy 102.5%
+  loan constant 8.39%, leverage spread -2.85 pp
+  management 8% (on EGI) $2,280, capex 5% (on GSR) $1,500
+  ledger check transferOK=True reconcileOK=True

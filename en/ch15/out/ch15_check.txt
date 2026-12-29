@@ -1,0 +1,7 @@
+Top 8: ['Seoul', 'Sejong', 'Gyeonggi', 'Incheon', 'Daejeon', 'Busan', 'Ulsan', 'Daegu']
+Python highest pair: Daejeon Daegu 0.976 | lowest pair: Sejong Ulsan 0.7203
+Correlations, 28 pairs: largest difference 1.2e-15
+Gyeonggi grid: 48 of 48 tiles in the same place -> match
+R-ONE sale deals, September 2026 (the value the screen table reads): {'Capital region': 3915, 'Seoul': 1113, 'Gyeonggi': 518, 'Incheon': 12042}
+Transport Ministry actual deals, 47 Gyeonggi areas, September 2026: 10672
+Region numbers shared by the pre-sale price table and the provinces: 0 / provinces 17

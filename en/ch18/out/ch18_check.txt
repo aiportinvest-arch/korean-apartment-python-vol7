@@ -1,0 +1,44 @@
+item                              Python           engine result
+gap own cash              168,361,200.00   168,361,200.00 match
+gap annual return (%)              -2.31            -2.31 match
+gap worst 1 equity        110,200,000.00   110,200,000.00 match
+gap worst 2 equity         62,400,000.00    62,400,000.00 match
+gap worst 3 equity         62,400,000.00    62,400,000.00 match
+gap 18-cell max diff                0.00             0.00 match
+auction minimum           640,000,000.00   640,000,000.00 match
+auction acq. taxes         11,469,084.00    11,469,084.00 match
+auction gains tax         212,543,805.32   212,543,805.32 match
+auction net profit         65,987,110.68    65,987,110.68 match
+auction return (%)                  9.21             9.21 match
+bid 600M net profit        85,507,000.00    85,507,000.00 match
+bid 700M net profit        61,073,274.30    61,073,274.30 match
+bid 800M net profit        36,302,400.80    36,302,400.80 match
+bid 900M net profit        11,194,000.00    11,194,000.00 match
+bid 1,000M net profit     -63,000,000.00   -63,000,000.00 match
+public sale round 0     1,000,000,000.00 1,000,000,000.00 match
+public sale round 1       900,000,000.00   900,000,000.00 match
+public sale round 2       800,000,000.00   800,000,000.00 match
+public sale round 3       700,000,000.00   700,000,000.00 match
+public sale round 4       600,000,000.00   600,000,000.00 match
+public sale round 5       500,000,000.00   500,000,000.00 match
+public sale round 6       500,000,000.00   500,000,000.00 match
+public sale round 8       500,000,000.00   500,000,000.00 match
+score total                        50.00            50.00 match
+largest shortfall         164,493,600.00   164,493,600.00 match
+first short month                   4.00             4.00 match
+curve 31-point max diff             0.00             0.00 match
+redev rate (%)                    120.00           120.00 match
+redev contribution        200,000,000.00   200,000,000.00 match
+redev levy                  2,000,000.00     2,000,000.00 match
+redev +0 yr net           410,000,000.00   410,000,000.00 match
+redev +3 yr net           302,000,000.00   302,000,000.00 match
+redev +6 yr net           194,000,000.00   194,000,000.00 match
+base net, delay 2 in      410,000,000.00   410,000,000.00 match
+
+35 match, 0 differ
+[engine only] maximum bid by target return:
+  0% KRW 939.01M, 5% KRW 780.30M, 10% KRW 663.90M
+[notice data] Seoul, announced from 2025-11-11:
+  27 notices, 192 unit types, mean 122.7 : 1, median 46.4 : 1 (matches the engine)
+[notice data] Seoul, announced from 2025-12-20:
+  26 notices, 186 unit types, mean 112.3 : 1, median 42.3 : 1 (matches the engine)

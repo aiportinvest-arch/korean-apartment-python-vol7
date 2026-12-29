@@ -1,0 +1,11 @@
+| Región | 1 año (node) | 1 año (Python) | Pantalla | Media 3 años (node) | Precio inicial (KRW 10k) | Jeonse inicial (KRW 10k) | Zona | Conversión (mes) |
+|---|---:|---:|---:|---:|---:|---:|---|---:|
+| Todo el país | +3.7743% | +3.7743% | +3.77% | +1.36% | 32,900 | 22,789 | False | 5.43%(202608) |
+| Seúl | +11.7210% | +11.7210% | +11.72% | +7.44% | 108,600 | 55,757 | True | 5.33%(202608) |
+| Gyeonggi | +6.6639% | +6.6639% | +6.66% | +2.54% | 47,800 | 31,969 | False | 5.44%(202608) |
+| Busan | +0.4973% | +0.4973% | +0.50% | -1.44% | 28,250 | 19,778 | False | 5.22%(202608) |
+
+Variación de 1 año en las 17 provincias: 0 casos en que node y Python difieren (incluidos los 4 de arriba)
+unsoldNational: 65,941 unidades (202609, 16 filas de total provincial) / indicador en pantalla 65,941
+Sumar unsoldOf de las 17 provincias tal cual da 69,395 (Gwangju y Jeonnam reciben la misma fila de total conjunto)
+Funciones del sitio ejecutadas para 4 regiones y 17 provincias, 26 líneas de cuerpos recortadas

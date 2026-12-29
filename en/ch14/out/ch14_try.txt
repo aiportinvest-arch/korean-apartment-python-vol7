@@ -1,0 +1,21 @@
+home: EN button → home@en
+    sidebar none (full width)
+purchase: EN button → home@en
+    sidebar ['Decide', 'Market', 'Invest', 'Evidence']
+auction: EN button → home@en
+    sidebar ['Invest', 'Market', 'Decide', 'Evidence']
+seoul: EN button → home@en
+    sidebar ['Market', 'Decide', 'Invest', 'Evidence']
+limits: EN button → limits@en
+    sidebar ['Evidence', 'Market', 'Decide', 'Invest']
+
+bold: This is a scenario calculator that helps with decisions.  
+plain: It is not financial, tax, legal or…
+short sample: ('This is a scenario tool. ', 'It is not advice.')
+
+sp: +3.77% −0.00% 0.00% +1,234.5 cases
+heatBg(cap .6): ['up 34%', 'up 19%', 'up 4%', 'down 19%', 'down 34%']
+rng(5), first three: [0.689775, 0.772743, 0.219763]
+end value after 12 months, 5·25·50·75·95%:
+  [99.16, 101.08, 102.39, 103.67, 105.55]
+90% band 99.2 to 105.5 (now 101.2)

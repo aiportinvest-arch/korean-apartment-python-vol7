@@ -1,0 +1,44 @@
+concepto                        Python           motor res.
+gap: efectivo propio    168,361,200.00  168,361,200.00 igual
+gap: rend. anual (%)             -2.31           -2.31 igual
+gap: peor 1, capital    110,200,000.00  110,200,000.00 igual
+gap: peor 2, capital     62,400,000.00   62,400,000.00 igual
+gap: peor 3, capital     62,400,000.00   62,400,000.00 igual
+gap 18 celdas, dif.               0.00            0.00 igual
+subasta: mínimo         640,000,000.00  640,000,000.00 igual
+subasta: adquisición     11,469,084.00   11,469,084.00 igual
+subasta: imp. ganancia  212,543,805.32  212,543,805.32 igual
+subasta: neto            65,987,110.68   65,987,110.68 igual
+subasta: rend. (%)                9.21            9.21 igual
+oferta 600M, neto        85,507,000.00   85,507,000.00 igual
+oferta 700M, neto        61,073,274.30   61,073,274.30 igual
+oferta 800M, neto        36,302,400.80   36,302,400.80 igual
+oferta 900M, neto        11,194,000.00   11,194,000.00 igual
+oferta 1,000M, neto     -63,000,000.00  -63,000,000.00 igual
+venta púb. ronda 0     1,000,000,000.00 1,000,000,000.00 igual
+venta púb. ronda 1      900,000,000.00  900,000,000.00 igual
+venta púb. ronda 2      800,000,000.00  800,000,000.00 igual
+venta púb. ronda 3      700,000,000.00  700,000,000.00 igual
+venta púb. ronda 4      600,000,000.00  600,000,000.00 igual
+venta púb. ronda 5      500,000,000.00  500,000,000.00 igual
+venta púb. ronda 6      500,000,000.00  500,000,000.00 igual
+venta púb. ronda 8      500,000,000.00  500,000,000.00 igual
+puntos totales                   50.00           50.00 igual
+faltante máximo         164,493,600.00  164,493,600.00 igual
+primer mes faltante               4.00            4.00 igual
+curva 31 puntos, dif.             0.00            0.00 igual
+reconstr.: tasa (%)             120.00          120.00 igual
+reconstr.: aporte       200,000,000.00  200,000,000.00 igual
+reconstr.: gravamen       2,000,000.00    2,000,000.00 igual
+reconstr.: neto +0      410,000,000.00  410,000,000.00 igual
+reconstr.: neto +3      302,000,000.00  302,000,000.00 igual
+reconstr.: neto +6      194,000,000.00  194,000,000.00 igual
+neto base, atraso 2     410,000,000.00  410,000,000.00 igual
+
+35 iguales, 0 distintos
+[solo motor] oferta máxima según el rendimiento meta:
+  0% KRW 939.01M, 5% KRW 780.30M, 10% KRW 663.90M
+[anuncios] Seúl, publicados desde 2025-11-11:
+  27 anuncios, 192 tipos, media 122.7 : 1, mediana 46.4 : 1 (igual al motor)
+[anuncios] Seúl, publicados desde 2025-12-20:
+  26 anuncios, 186 tipos, media 112.3 : 1, mediana 42.3 : 1 (igual al motor)

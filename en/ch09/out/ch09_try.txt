@@ -1,0 +1,35 @@
+[seized property appraised at KRW 500M]
+| Failed | Onbid minimum | Of appraisal | Deposit | Court 20% | Court 30% |
+|---:|---:|---:|---:|---:|---:|
+| 0 | KRW 500M | 100% | KRW 50M | KRW 500M | KRW 500M |
+| 1 | KRW 450M | 90% | KRW 45M | KRW 400M | KRW 350M |
+| 2 | KRW 400M | 80% | KRW 40M | KRW 320M | KRW 245M |
+| 3 | KRW 350M | 70% | KRW 35M | KRW 256M | KRW 171.5M |
+| 4 | KRW 300M | 60% | KRW 30M | KRW 204.8M | KRW 120.05M |
+| 5 | KRW 250M | 50% | KRW 25M | KRW 163.84M | KRW 84.03M |
+| 6 | KRW 250M | 50% | KRW 25M | KRW 131.07M | KRW 58.82M |
+| 8 | KRW 250M | 50% | KRW 25M | KRW 83.89M | KRW 28.82M |
+Floor (50%) first reached after 5 failed rounds (about 5 weeks at one round a week)
+
+After 3 failed rounds: minimum bid KRW 350M, deposit KRW 35M
+Winning at KRW 360M -> balance KRW 325M, due 7 days from the sale decision (up to 30)
+  with a bid of KRW 350M the deposit is still KRW 35M (set on the minimum bid)
+  with a bid of KRW 400M the deposit is still KRW 35M (set on the minimum bid)
+  with a bid of KRW 450M the deposit is still KRW 35M (set on the minimum bid)
+
+[base amount] appraisal KRW 500M, first sale price KRW 450M, after 3 failed rounds
+  entering 500M gives KRW 350M, entering 450M gives KRW 315M
+
+[screen default: appraisal KRW 1,000M]
+| Failed | Onbid minimum | Of appraisal | Deposit | Court 20% | Court 30% |
+|---:|---:|---:|---:|---:|---:|
+| 0 | KRW 1,000M | 100% | KRW 100M | KRW 1,000M | KRW 1,000M |
+| 1 | KRW 900M | 90% | KRW 90M | KRW 800M | KRW 700M |
+| 2 | KRW 800M | 80% | KRW 80M | KRW 640M | KRW 490M |
+| 3 | KRW 700M | 70% | KRW 70M | KRW 512M | KRW 343M |
+| 4 | KRW 600M | 60% | KRW 60M | KRW 409.6M | KRW 240.1M |
+| 5 | KRW 500M | 50% | KRW 50M | KRW 327.68M | KRW 168.07M |
+| 6 | KRW 500M | 50% | KRW 50M | KRW 262.14M | KRW 117.65M |
+| 8 | KRW 500M | 50% | KRW 50M | KRW 167.77M | KRW 57.65M |
+
+KRW 500M, 3 failed rounds: Onbid minimum minus court minimum (20% input) = KRW 94M

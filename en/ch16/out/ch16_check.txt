@@ -1,0 +1,18 @@
+173 Seoul and Gyeonggi region paths: kr.js true 88, Python true 88, different 0
+Gyeonggi end names that are true: Gyeongbu-1>Gwacheon-si, Gyeongbu-1>Uiwang-si, Gwacheon-si, Gwangmyeong-si, Guri-si, East-1>Guri-si, East-1>Hanam-si, West Coast>Gwangmyeong-si, Seongnam-si>Bundang-gu, Seongnam-si>Sujeong-gu, Seongnam-si>Jungwon-gu, Suwon-si>Yeongtong-gu, Suwon-si>Jangan-gu, Suwon-si>Paldal-gu, Anyang-si>Dongan-gu, Yongin-si>Giheung-gu, Yongin-si>Suji-gu, Uiwang-si, Hanam-si, Hwaseong-si>Dongtan-gu
+
+1434 complex rows (all Seoul and Gyeonggi district and city pages)
+sale deals    jeonse deals  ratio   rows
+3 or more     0             blank      75
+3 or more     1             blank     127
+3 or more     2 or more     shown    1173
+3 or more     2 or more     blank       1
+under 3       0             blank      20
+under 3       1             blank      20
+under 3       2 or more     shown      13
+under 3       2 or more     blank       5
+/ko/tools/purchase/          fields {'P': True, 'area': True}  loads seoul_prefill.js True
+/ko/tools/gap-investment/    fields {'P': True, 'J': True, 'area': True}  loads seoul_prefill.js True
+/ko/tools/jeonse-wolse/      fields {'P': True, 'j': True}  loads seoul_prefill.js True
+/ko/tools/mortgage/          fields {'P': True}  loads seoul_prefill.js True
+/ko/tools/tax-cost/          fields {'a_price': True, 'a_area': True}  loads seoul_prefill.js True

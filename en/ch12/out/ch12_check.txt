@@ -1,0 +1,7 @@
+test_engine.js: JS engine tests: 96 passed, 0 failed, 96 total
+  tests with PMI in the name: 5, failed: 0
+mort   54 cases x 7 values, mismatches: 0
+item  216 cases x 3 values, mismatches: 0
+sale  144 cases x 4 values, mismatches: 0
+mismatches in all 414 cases: 0
+SALT cap check: [40400, 40400.0, 30400.1, 11900.0]

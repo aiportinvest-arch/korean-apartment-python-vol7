@@ -1,0 +1,22 @@
+tasas básicas de ganancia de capital, deducción progresiva (millones de KRW)
+  6% 0.00, 15% 1.26, 24% 5.76, 35% 15.44
+  38% 19.94, 40% 25.94, 42% 35.94, 45% 65.94
+tasas estándar del impuesto predial, deducción progresiva (KRW)
+  0.1% 0, 0.15% 30,000, 0.25% 180,000, 0.4% 630,000
+  la misma tabla como 'monto base por tramo':
+    impuesto en KRW 60M: KRW 60,000
+    impuesto en KRW 150M: KRW 195,000
+    impuesto en KRW 300M: KRW 570,000
+ganancia de capital: 4,022 puntos, mayor diferencia KRW 0.000000
+impuesto predial: 4,010 puntos, mayor diferencia KRW 0.000000
+impuesto en cada límite y aumento por 1 won más (KRW)
+      14M: impuesto      840,000, +0.15
+      50M: impuesto    6,240,000, +0.24
+      88M: impuesto   15,360,000, +0.35
+     150M: impuesto   37,060,000, +0.38
+     300M: impuesto   94,060,000, +0.40
+     500M: impuesto  174,060,000, +0.42
+   1,000M: impuesto  384,060,000, +0.45
+tasa de adquisición en los límites (precio en millones de KRW)
+  600.00: 1.0000%, 600.01: 1.0001%, 750.00: 2.0000%
+  899.99: 2.9999%, 900.00: 3.0000%, 900.01: 3.0000%

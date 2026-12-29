@@ -1,0 +1,17 @@
+| Use | Sold | Average ratio | Ratio of totals | Minimums/appraisals | Sold % check | Bids per sale check |
+|---|---:|---:|---:|---:|---:|---:|
+| All | 8,793 | 57.1% | 37.7% | 34.3% | 61.43% | 2.06 |
+| Residential buildings | 1,564 | 64.3% | 58.7% | 54.6% | 56.46% | 2.65 |
+| Apartment | 523 | 76.4% | 80.1% | 75.5% | 61.38% | 3.87 |
+| Row and multiplex | 375 | 60.7% | 45.5% | 41.3% | 54.99% | 2.07 |
+| Detached and multi-unit | 279 | 55.6% | 43.4% | 40.1% | 67.39% | 1.69 |
+| Retail and business | 31 | 48.5% | 23.2% | 20.3% | 40.26% | 1.39 |
+| Building land | 655 | 62.6% | 27.4% | 24.9% | 76.43% | 2.08 |
+
+All: average winning ratio 57.09%, but winning prices / appraisals = 37.73%
+All: average ratio to minimum 111.23% / winning prices / minimums = 109.93%
+-> The lower the ratio at which large properties sell, the further the ratio of totals falls below the average.
+
+Apartment dot: x = 75.5% (ratio of totals), y = 76.4% (mean per property) -> same definition: y = 80.1%
+
+[3 example properties] ratios [40, 80, 90]% -> average 70.0%, ratio of totals 50.0%

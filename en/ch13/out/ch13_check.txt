@@ -1,0 +1,10 @@
+status counts: {'confirmed': 53, 'struct': 2, 'unknown': 1, 'unsure': 1} 
+  same as the constants: True
+statuses of the 7 constants match the file: True
+rule names per screen match the screen code: True (8 screens)
+ruleNote: 213 sets of rule names, mismatches: 0
+  (13 screens rechecked with the constants, mismatches: 0)
+flags: 500 inputs x 13 warning rules, mismatches: 0
+  most frequent: [('presale_shortfall', 308), ('loan_forbidden', 265), ('cgt_surcharge', 238)] 
+  never fired: []
+  warnings when presale.shortfall = 0: ['presale_shortfall']

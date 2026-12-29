@@ -1,0 +1,25 @@
+[Hipotecas] $400,000, inicial 10%, 7 años, impuesto 1.49%, seguro $1,800, PMI 0.5%
+  A 30 años 7.11%    P&I $2,422  total/mes $3,218  interés total $511,827
+    interés 7 años $172,115  saldo año 7 $328,688  fin del PMI 117/102 meses
+  B 15 años 6.45%    P&I $3,126  total/mes $3,923  interés total $202,698
+    interés 7 años $136,553  saldo año 7 $233,961  fin del PMI 37/31 meses
+  C 30a+1pto 6.86%   P&I $2,361  total/mes $3,158  interés total $490,081
+    interés 7 años $165,762  saldo año 7 $327,410  fin del PMI 114/99 meses
+  costo de puntos $3,600, equilibrio 60 meses
+  tasa +1pp: P&I $2,669 (+247)
+  precio +10%: P&I $2,664 (+242)
+  inicial 20%: P&I $2,153 (-269)
+[Sensibilidad] presupuesto $3,200, vivienda $400,000, inicial 20%, cap rate 6%
+  5.11%: precio máximo $545,599, PITI con $400k $2,386,
+         constante del préstamo 6.52%, diferencial -0.52pp, DSCR 1.15
+  6.11%: precio máximo $500,427, PITI con $400k $2,588,
+         constante del préstamo 7.28%, diferencial -1.28pp, DSCR 1.03
+  7.11%: precio máximo $460,495, PITI con $400k $2,799,
+         constante del préstamo 8.07%, diferencial -2.07pp, DSCR 0.93
+  8.11%: precio máximo $425,191, PITI con $400k $3,019,
+         constante del préstamo 8.90%, diferencial -2.90pp, DSCR 0.84
+  9.11%: precio máximo $393,952, PITI con $400k $3,247,
+         constante del préstamo 9.75%, diferencial -3.75pp, DSCR 0.77
+[Tablero 06] $300,000 en 2021 Q2: índice FHFA de EE. UU. 509.50 → 719.87
+  hoy $423,868 (+41.3%)
+[Mapa] California: (P&I mensual + impuesto) ÷ ingreso = 53.0%

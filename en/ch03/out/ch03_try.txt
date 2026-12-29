@@ -1,0 +1,27 @@
+[Main book, chapter 3 case] Seoul KRW 900M, income KRW 80M, 30 years, rate 4% + stress 3%p
+  LTV 40% -> KRW 360M, price-band cap KRW 600M, DSR 40% maximum KRW 400.82M
+  limit = KRW 360M (LTV is lowest)
+  loan KRW 360M: stressed DSR 35.9%
+  loan KRW 400M: stressed DSR 39.9%
+  loan KRW 450M: stressed DSR 44.9%
+  monthly payment on KRW 360M: at 4.0% KRW 1,718,695 / at stressed 7.0% KRW 2,395,089
+
+| Price | LTV 40% | Price-band cap | Limit |
+|---:|---:|---:|---:|
+| KRW 900M | KRW 360M | KRW 600M | KRW 360M |
+| KRW 1,500M | KRW 600M | KRW 600M | KRW 600M |
+| KRW 1,501M | KRW 600.4M | KRW 400M | KRW 400M |
+| KRW 2,000M | KRW 800M | KRW 400M | KRW 400M |
+| KRW 2,500M | KRW 1,000M | KRW 400M | KRW 400M |
+| KRW 3,000M | KRW 1,200M | KRW 200M | KRW 200M |
+
+[Loan screen defaults] price KRW 800M, loan KRW 400M, rate 4.88%, income KRW 90M, metro restricted zone, no home
+| Case | Max loan | Verdict | LTV card | DSR | DSR 40% limit |
+|---|---:|---|---:|---:|---:|
+| Defaults | KRW 320M | LTV is lowest | KRW 320M | 38.7% (+3.0%p) | KRW 413.56M |
+| Price KRW 2,000M | KRW 400M | metro price-band cap is lowest | KRW 800M | 38.7% (+3.0%p) | KRW 413.56M |
+| Income KRW 50M | KRW 229.75M | DSR 40% is lowest | KRW 320M | 69.6% (+3.0%p) | KRW 229.75M |
+| One home, no sale pledge | KRW 0 | metro price-band cap is lowest | KRW 320M | 38.7% (+3.0%p) | KRW 413.56M |
+| Old debt KRW 40M a year | KRW 0 | DSR 40% is lowest | KRW 320M | 83.1% (+3.0%p) | KRW 0 |
+| Not metro, not restricted | KRW 480.62M | DSR 40% is lowest | KRW 560M | 33.3% (+1.5%p) | KRW 480.62M |
+| Metro, not restricted | KRW 480.62M | DSR 40% is lowest | KRW 560M | 33.3% (+1.5%p) | KRW 480.62M |

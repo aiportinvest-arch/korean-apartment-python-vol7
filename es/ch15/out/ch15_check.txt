@@ -1,0 +1,10 @@
+8 primeras: ['Seúl', 'Sejong', 'Gyeonggi', 'Incheon', 'Daejeon', 'Busan', 'Ulsan', 'Daegu']
+Python, par más alto: Daejeon Daegu 0.976 
+  par más bajo: Sejong Ulsan 0.7203
+Correlaciones, 28 pares: máxima diferencia 1.2e-15
+Cuadrícula de Gyeonggi: 48 de 48 mosaicos en el mismo lugar -> coincide
+Ventas R-ONE, sept. 2026 (valor que lee la tabla de pantalla):
+  {'Área capital': 3915, 'Seúl': 1113, 'Gyeonggi': 518, 'Incheon': 12042}
+Ventas declaradas al ministerio, 47 zonas de Gyeonggi, sept. 2026: 10672
+Números de región comunes a la tabla de vivienda nueva y las provincias:
+  0 / provincias 17
