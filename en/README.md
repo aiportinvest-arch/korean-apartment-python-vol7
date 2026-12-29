@@ -1,4 +1,4 @@
-# Code for *Compare Your Apartment Decision by Plugging in Assumptions* (Python, 7)
+# Code for *Compare Your Apartment Decision by Plugging in Assumptions* (Python, 6)
 
 Author: Jason Lee. The experiment scripts and their saved output, one folder per chapter.
 

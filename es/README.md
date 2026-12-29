@@ -1,4 +1,4 @@
-# Código de *Compare su decisión sobre un apartamento poniendo supuestos* (Python, 7)
+# Código de *Compare su decisión sobre un apartamento poniendo supuestos* (Python, 6)
 
 Autor: Jason Lee. Los scripts de experimentos y su salida guardada, una carpeta por capítulo.
 
