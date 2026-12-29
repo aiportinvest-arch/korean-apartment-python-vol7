@@ -72,7 +72,7 @@ def levy(g):
         if g <= top: break
         lo = top
     return tax
-def redev(after=9e11, delay_input=0, prior=5e8, ptot=5e11, cost=3e11, unit=8e8, buy=9e8, fr=4, base=8, mkt=1.8e9, ex=1e8):
+def redev(after=9e10, delay_input=0, prior=5e8, ptot=5e10, cost=3e10, unit=8e8, buy=9e8, fr=4, base=8, mkt=1.8e9, ex=1e8):
     pr = (after - cost) / ptot * 100; rv = prior * pr / 100; ct = unit - rv; lv = levy(ex)
     rows = []
     for dly in (0, 3, 6):
@@ -84,5 +84,5 @@ pr, rv, ct, lv, rows = redev()
 print(f"\n재건축: 비례율 {pr:.1f}% · 권리가액 {man(rv)} · 분담금 {man(ct)} · 환수금 {man(lv)}")
 for dly, yrs, fin, inv, net, pct in rows:
     print(f"  +{dly}년 지연: {yrs}년 · 금융 {man(fin)} · 투입 {man(inv)} · 순이익 {man(net)} · {pct:.1f}%")
-print("  종후자산 변동: " + ", ".join(f"{x:+d}% 비례율 {redev(9e11 * (1 + x / 100))[0]:.1f}% 분담 {man(redev(9e11 * (1 + x / 100))[2])} 순이익 {man(redev(9e11 * (1 + x / 100))[4][0][4])}" for x in (-20, -10, 0, 10, 20)))
+print("  종후자산 변동: " + ", ".join(f"{x:+d}% 비례율 {redev(9e10 * (1 + x / 100))[0]:.1f}% 분담 {man(redev(9e10 * (1 + x / 100))[2])} 순이익 {man(redev(9e10 * (1 + x / 100))[4][0][4])}" for x in (-20, -10, 0, 10, 20)))
 print(f"  delayYears=2 를 넣어도 기준 순이익 {man(redev(delay_input=2)[4][0][4])} (입력 지연이 반영되지 않음)")

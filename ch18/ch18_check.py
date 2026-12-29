@@ -31,7 +31,7 @@ o.onbid = [0, 1, 2, 3, 4, 5, 6, 8].map(n => K.minPriceAfter(1e9, n, "onbid", R))
 o.score = K.presaleScore({ homelessYears: 8, dependents: 3, accountYears: 10, spouseAccountYears: 0 }, R).total;
 const cf = K.presaleCashflow({ price: 9e8, depositPct: 10, interimPct: 60, interimCount: 6, interimEveryMonths: 4, interimLoanPct: 60, loanRatePct: 4.88, balanceMonth: 30, balanceLoan: 3e8, savings: 1.2e8, monthlySaving: 150e4, interestAtEnd: false });
 o.cfNeed = cf.worstNeed; o.cfFirst = cf.shortfallMonth; o.cfCurve = cf.curve.map(c => c.cash);
-const rs = { priorAppraisal: 5e8, priorTotal: 5e11, afterTotal: 9e11, totalCost: 3e11, newUnitPrice: 8e8, purchasePrice: 9e8, financeRatePct: 4, baseYears: 8, marketAfter: 1.8e9, members: 1000, avgExcessGain: 1e8 };
+const rs = { priorAppraisal: 5e8, priorTotal: 5e10, afterTotal: 9e10, totalCost: 3e10, newUnitPrice: 8e8, purchasePrice: 9e8, financeRatePct: 4, baseYears: 8, marketAfter: 1.8e9, members: 1000, avgExcessGain: 1e8 };
 const rd = K.redevelopment(rs, R); o.rd = [rd.proportionalPct, rd.contribution, rd.levy, ...rd.scenarios.map(x => x.net)];
 o.rdDelay = K.redevelopment({ ...rs, delayYears: 2 }, R).scenarios[0].net;
 if (ap && existsSync(ap)) {
