@@ -1,4 +1,4 @@
-"""5장 직접 해 볼 것: 전월세 함수 여섯 개와 화면의 신호 판정(가정으로 만든 예시 값).
+"""5장 직접 해 볼 것: 전월세 함수 일곱 개와 화면의 신호 판정(가정으로 만든 예시 값).
 kr.js 의 conversionCapPct·jeonseToWolse·wolseToJeonse·impliedConversionPct·tenantCompare·depositSafety·landlordYield,
 tax_kr.js 의 brokerageFee(임대차), jeonse.html 의 신호(80%·90%)와 하락률 식을 옮겼다. 표준 라이브러리만 쓴다."""
 import sys

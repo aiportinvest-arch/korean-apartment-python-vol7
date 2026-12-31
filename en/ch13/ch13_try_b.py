@@ -1,6 +1,9 @@
 # ch13_try_b.py - the warning-table evaluator flags(), with 0 counted as a value or not
 # The 5 rule conditions are copied from flags_kr.json. Case values are assumptions.
 import math
+import sys
+
+sys.stdout.reconfigure(encoding="utf-8")
 
 RULES = [
     {"id": "dsr_over", "when": [["dsr.ratio", ">", 40]]},

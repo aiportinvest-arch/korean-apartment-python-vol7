@@ -1,6 +1,9 @@
 # ch13_try_b.py - el evaluador de advertencias flags(), contando o no el 0 como valor
 # Las 5 condiciones se copian de flags_kr.json. Los valores de los casos son supuestos.
 import math
+import sys
+
+sys.stdout.reconfigure(encoding="utf-8")
 
 RULES = [
     {"id": "dsr_over", "when": [["dsr.ratio", ">", 40]]},

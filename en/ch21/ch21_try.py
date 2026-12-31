@@ -3,6 +3,9 @@
 foreclosureMaxBid, taxLien, reoCompare, houseHack (+rental) and newBuild of engine.js,
 rewritten with the standard library. Inputs are the screen defaults of 2026-12-20, assumptions.
 """
+import sys
+
+sys.stdout.reconfigure(encoding="utf-8")
 PMI_AUTO_LTV = 0.78       # rules_us.json pmiAutoLTV
 
 

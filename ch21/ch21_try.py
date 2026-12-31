@@ -3,6 +3,9 @@
 engine.js 의 foreclosureMaxBid·taxLien·reoCompare·houseHack(+rental)·newBuild 를
 표준 라이브러리만으로 다시 썼다. 입력은 2026-12-20 화면 기본값이며 모두 가정이다.
 """
+import sys
+
+sys.stdout.reconfigure(encoding="utf-8")
 PMI_AUTO_LTV = 0.78       # rules_us.json pmiAutoLTV
 
 

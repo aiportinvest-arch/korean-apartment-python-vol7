@@ -1,4 +1,4 @@
-"""Práctica del capítulo 5: seis funciones de arrendamiento y la regla de señal de la pantalla (valores de ejemplo supuestos).
+"""Práctica del capítulo 5: siete funciones de arrendamiento y la regla de señal de la pantalla (valores de ejemplo supuestos).
 Pasa a Python conversionCapPct·jeonseToWolse·wolseToJeonse·impliedConversionPct·tenantCompare·depositSafety·landlordYield de kr.js,
 brokerageFee (arriendo) de tax_kr.js, y la señal 80%/90% y la fórmula de caída de jeonse.html. Solo biblioteca estándar."""
 import sys

@@ -1,4 +1,4 @@
-"""Chapter 5 hands-on: six lease functions and the screen's signal rule (assumed example values).
+"""Chapter 5 hands-on: seven lease functions and the screen's signal rule (assumed example values).
 Ports conversionCapPct·jeonseToWolse·wolseToJeonse·impliedConversionPct·tenantCompare·depositSafety·landlordYield from kr.js,
 brokerageFee (lease) from tax_kr.js, and the 80%/90% signal and price-drop formula from jeonse.html. Standard library only."""
 import sys

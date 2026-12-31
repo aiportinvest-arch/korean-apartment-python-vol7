@@ -1,6 +1,9 @@
 # ch13_try_b.py - 경고 표(flags_kr.json) 평가기 flags() 재현과, 0 을 값으로 볼 때와 아닐 때의 차이
 # 규칙 5개의 조건은 flags_kr.json 에서 옮겨 적었다. 사례 값은 가정이다.
 import math
+import sys
+
+sys.stdout.reconfigure(encoding="utf-8")
 
 RULES = [
     {"id": "dsr_over", "when": [["dsr.ratio", ">", 40]]},
